@@ -13,6 +13,16 @@ Before running the tool, it is recommended that you create a new top level folde
 To run the tool, choose the folder that you want to process (below, “Original”) and your output folder to save the processed data to (below, “Converted”). You can only process a folder, not individual files. If you have multiple subdirectories to convert, just choose the parent directory. The Crow corpus processing tool will process all the subdirectories and recreate the directory structure in the output folder. DO NOT select the same folder to read and write the files. 
 File types that are supported include .pdf, .doc, .docx., .html, and .pptx.
 
+INSERT IMAGE HERE
+
+## Document inspection
+Once the files have been processed (after each processing step), inspect documents to ensure proper conversion:
+### Check for errors in the program’s debug window
+### Determine whether you have the same number of input and output files: 
+#### If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see screenshot below).
+INSERT IMAGE HERE
+#### For Macs, right click and choose “Get Info” to get the number of files
+
 
 
 
