@@ -17,11 +17,16 @@ INSERT IMAGE HERE
 
 ## Document inspection
 Once the files have been processed (after each processing step), inspect documents to ensure proper conversion:
-### Check for errors in the program’s debug window
-### Determine whether you have the same number of input and output files: 
-#### If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see screenshot below).
-INSERT IMAGE HERE
-#### For Macs, right click and choose “Get Info” to get the number of files
+1. Check for errors in the program’s debug window
+
+2. Determine whether you have the same number of input and output files: 
+   a. If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see 
+      screenshot below).
+      INSERT IMAGE HERE
+   b. For Macs, right click and choose “Get Info” to get the number of files
+
+3. Check if there are any files that haven’t been processed correctly. Look for files of size 0 bytes or 1 byte. Change your view to list view in order to see the file sizes of all the files in a folder.
+
 
 
 
