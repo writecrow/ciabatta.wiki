@@ -2,9 +2,16 @@
 ***
 # Welcome to the ciabatta wiki!
 
-## Ciabatta Download
+## Ciabatta download
 Download the latest release at https://github.com/writecrow/corpus_text_processor/releases
 The tool does not come with an installer. Instead, just save the .exe file to your Desktop. You can run it from there. 
+
+## Create a top level folder
+Before running the tool, it is recommended that you create a new top level folder to save your processed files to. You can create that folder at the same level of the top level parent directory for the files you wish to process. You don’t need to recreate the subdirectory structure because the Crow corpus processing tool will do this for you. 
+
+## Process folder
+To run the tool, choose the folder that you want to process (below, “Original”) and your output folder to save the processed data to (below, “Converted”). You can only process a folder, not individual files. If you have multiple subdirectories to convert, just choose the parent directory. The Crow corpus processing tool will process all the subdirectories and recreate the directory structure in the output folder. DO NOT select the same folder to read and write the files. 
+File types that are supported include .pdf, .doc, .docx., .html, and .pptx.
 
 
 
