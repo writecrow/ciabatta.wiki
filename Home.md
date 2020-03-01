@@ -35,7 +35,7 @@ Once the files have been processed (after each processing step), inspect documen
       the file name: colons and other symbols, other language characters, etc. Remove these from the file name and 
       try again. 
 
-## Known limitations:
+## Known limitations
 Text-as-image PDFs, potentially some character encoding types, potentially files that consist primarily of non-Romanized characters.
 
 
