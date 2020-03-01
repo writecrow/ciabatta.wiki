@@ -1,3 +1,5 @@
+The Corpus Text Processor is a downloadable application for Windows and Mac that provides batched (multiple-file) operations for common corpus processing tasks.
+
 ![Screenshot of application UI](https://user-images.githubusercontent.com/4305692/75635296-83c5d500-5bda-11ea-9253-13d789613dda.png)
 
 ## Ciabatta download
