@@ -1,4 +1,4 @@
-The Corpus Text Processor is a downloadable application for Windows and Mac that provides batched (multiple-file) operations for common corpus processing tasks. The screenshot of the application below shows the 4 tasks that are currently available.
+The Corpus Text Processor is a downloadable application for Windows and Mac that provides batched (multiple-file) operations for common corpus processing tasks. The screenshot of the application below shows the four tasks that currently available.
 
 ![Screenshot of application UI](https://user-images.githubusercontent.com/4305692/75635296-83c5d500-5bda-11ea-9253-13d789613dda.png)
 
@@ -50,7 +50,12 @@ Once the files have been processed (after each processing step), inspect documen
       the file name: colons and other symbols, other language characters, etc. Remove these from the file name and try again. 
 
 ## Known limitations
-Text-as-image PDFs, potentially some character encoding types, potentially files that consist primarily of non-Romanized characters.
+- Text-as-image PDFs are not currently supported for conversion to plaintext. We are the the alpha-stage for developing a scripted tool for using an OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
+- The tool can detect and convert all of the encoding types listed on the [Chardet library page](https://pypi.org/project/chardet/). Tool tool will make a best-effort attempt to convert other encoding types, but is not guaranteed to work.
+- Text files that consist primarily of non-Romanized characters may interfere with the tool's ability to identify the encoding type and may not convert
+- Converting files of type `.doc` to plaintext is not currently supported. We recommend using a batch utility to convert `.doc` files to `.docx` format, then using the Corpus Text Processor to convert those to plaintext:
+  * MacOS: the built-in `textutil` utility can do this. See https://www.chriswrites.com/convert-txt-rtf-doc-and-docx-files-with-textutil/
+  * Windows: Zilla word-to-text is a free application. Download at https://download.cnet.com/Zilla-Word-To-Text-Converter/3000-2079_4-75118863.html
 
 
 
