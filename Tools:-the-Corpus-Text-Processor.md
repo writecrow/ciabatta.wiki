@@ -50,7 +50,7 @@ Once the files have been processed (after each processing step), inspect documen
       the file name: colons and other symbols, other language characters, etc. Remove these from the file name and try again. 
 
 ## Known limitations
-- Text-as-image PDFs are not currently supported for conversion to plaintext. We are the the alpha-stage for developing a scripted tool for using an OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
+- Text-as-image PDFs are not currently supported for conversion to plaintext. We are in alpha development for a script that uses the Textract OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
 - The tool can detect and convert all of the encoding types listed on the [Chardet library page](https://pypi.org/project/chardet/). Tool tool will make a best-effort attempt to convert other encoding types, but is not guaranteed to work.
 - Text files that consist primarily of non-Romanized characters may interfere with the tool's ability to identify the encoding type and may not convert
 - Converting files of type `.doc` to plaintext is not currently supported. We recommend using a batch utility to convert `.doc` files to `.docx` format, then using the Corpus Text Processor to convert those to plaintext:
