@@ -5,7 +5,7 @@ The Corpus Text Processor is a downloadable application for Windows and Mac that
 After executing the operations on a set of files in a given folder, the Corpus Text Processor provides debugging output, indicating how many files were processed, and which files, if any, had issues.
 
 **Contents**
-- [Download](#download)
+- [Downloading the application](#download)
   * [Trouble installing?](#trouble-installing-)
 - [Create a top level folder](#create-a-top-level-folder)
 - [Process folder](#process-folder)
@@ -15,7 +15,7 @@ After executing the operations on a set of files in a given folder, the Corpus T
 ***
 
 
-## Download
+## Downloading the application
 - [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta2/CorpusTextProcessor.exe) (v1.0-beta2; released February 22, 2020)
 - [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) (v1.0-beta3; released Feburary 29, 2020)
 
@@ -23,22 +23,20 @@ After executing the operations on a set of files in a given folder, the Corpus T
 - See [Mac Installation](https://github.com/writecrow/corpus_text_processor/wiki/Mac-Installation)
 - See [Windows Installation](https://github.com/writecrow/corpus_text_processor/wiki/Windows-Installation)
 
-## Create a top level folder
-Before running the tool, it is recommended that you create a new top level folder to save your processed files to. You can create that folder at the same level of the top level parent directory for the files you wish to process. You don’t need to recreate the subdirectory structure because the Crow corpus processing tool will do this for you. 
+## Preparing files to be processed
+Before running the tool, place all files to be processed in a specific folder; this can include sub-directories. It is recommended that you then create a new top-level folder to save your processed files to. You can create that folder at the same level of the top-level parent directory for the files you wish to process. You don’t need to recreate the sub-directory structure because the corpus processing tool will do this for you. 
 
-## Process folder
-To run the tool, choose the folder that you want to process (below, “Original”) and your output folder to save the processed data to (below, “Converted”). You can only process a folder, not individual files. If you have multiple subdirectories to convert, just choose the parent directory. The Crow corpus processing tool will process all the subdirectories and recreate the directory structure in the output folder. DO NOT select the same folder to read and write the files. 
-File types that are supported include .pdf, .doc, .docx., .html, and .pptx.
+## Processing a folder of files
+To run the tool, choose the folder that you want to process (below, “Original”) and your output folder to save the processed data to (below, “Converted”). You can only process a folder, not individual files. If you have multiple sub-directories to convert, just choose the parent directory. The corpus processing tool will process all the sub-directories and recreate the directory structure in the output folder. DO NOT select the same folder to read and write the files. 
 
 INSERT IMAGE HERE
 
-## Document inspection
+## Reviewing the results
 Once the files have been processed (after each processing step), inspect documents to ensure proper conversion:
 1. Check for errors in the program’s debug window
 
 2. Determine whether you have the same number of input and output files: 
-   a. If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see 
-      screenshot below).
+   a. If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see screenshot below).
       INSERT IMAGE HERE
    b. For Macs, right click and choose “Get Info” to get the number of files
 
@@ -49,8 +47,7 @@ Once the files have been processed (after each processing step), inspect documen
    b. Is the file name too long? Try renaming the file, retaining important information in the filename (e.g., 
       name or group number)
    c. Are there special characters in the file name? If a file doesn’t convert, check for special characters in 
-      the file name: colons and other symbols, other language characters, etc. Remove these from the file name and 
-      try again. 
+      the file name: colons and other symbols, other language characters, etc. Remove these from the file name and try again. 
 
 ## Known limitations
 Text-as-image PDFs, potentially some character encoding types, potentially files that consist primarily of non-Romanized characters.
