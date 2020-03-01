@@ -53,9 +53,9 @@ Once the files have been processed (after each processing step), inspect documen
 - Text-as-image PDFs are not currently supported for conversion to plaintext. We are in alpha development for a script that uses the Textract OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
 - The tool can detect and convert all of the encoding types listed on the [Chardet library page](https://pypi.org/project/chardet/). The tool will make a best-effort attempt to convert other encoding types  but is not guaranteed to work.
 - Text files that consist primarily of non-Romanized characters may interfere with the tool's ability to identify the encoding type and may not convert.
-- Converting files of type `.doc` to plaintext is not currently supported. We recommend using a batch utility to convert `.doc` files to `.docx` format, then using the Corpus Text Processor to convert those to plaintext:
-  * MacOS: the built-in `textutil` utility can do this. See https://www.chriswrites.com/convert-txt-rtf-doc-and-docx-files-with-textutil/
-  * Windows: Zilla word-to-text is a free application. Download at https://download.cnet.com/Zilla-Word-To-Text-Converter/3000-2079_4-75118863.html
+- Converting files of type `.doc` to plaintext is not currently supported. We recommend using a batch utility to convert `.doc` files to `.docx` format, which this application can convert. Here are recommended utilities for converting `.doc` files:
+  * **MacOS**: the built-in `textutil` utility can do this. See the tutorial at https://www.chriswrites.com/convert-txt-rtf-doc-and-docx-files-with-textutil/
+  * **Windows**: Zilla word-to-text is a free application. Download at https://download.cnet.com/Zilla-Word-To-Text-Converter/3000-2079_4-75118863.html
 
 
 
