@@ -5,11 +5,11 @@ The Corpus Text Processor is a downloadable application for Windows and Mac that
 After executing the operations on a set of files in a given folder, the Corpus Text Processor provides debugging output, indicating how many files were processed, and which files, if any, had issues.
 
 **Contents**
-- [Downloading the application](#download)
+- [Downloading the application](#downloading-the-application)
   * [Trouble installing?](#trouble-installing-)
-- [Create a top level folder](#create-a-top-level-folder)
-- [Process folder](#process-folder)
-- [Document inspection](#document-inspection)
+- [Preparing files to be processed](#preparing-files-to-be-processed)
+- [Processing a folder of files](#processing-a-folder-of-files)
+- [Reviewing the results](#reviewing-the-results)
 - [Known limitations](#known-limitations)
 
 ***
