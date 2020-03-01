@@ -5,8 +5,8 @@ The Corpus Text Processor is a downloadable application for Windows and Mac that
 After executing the operations on a set of files in a given folder, the Corpus Text Processor provides debugging output, indicating how many files were processed, and which files, if any, had issues.
 
 ## Download
-- [Windows (v1.0-beta2; 2020-02-22)](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta2/CorpusTextProcessor.exe)
-- [Mac (v1.0-beta3; 2020-02-29)](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg)
+- [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta2/CorpusTextProcessor.exe) (v1.0-beta2; released February 22, 2020)
+- [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) (v1.0-beta3; released Feburary 29, 2020)
 
 ### Trouble installing?
 - See [Mac Installation](https://github.com/writecrow/corpus_text_processor/wiki/Mac-Installation)
