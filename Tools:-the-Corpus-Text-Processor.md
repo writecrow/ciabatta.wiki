@@ -1,10 +1,16 @@
-The Corpus Text Processor is a downloadable application for Windows and Mac that provides batched (multiple-file) operations for common corpus processing tasks.
+The Corpus Text Processor is a downloadable application for Windows and Mac that provides batched (multiple-file) operations for common corpus processing tasks. The screenshot of the application below shows the 4 tasks that are currently available.
 
 ![Screenshot of application UI](https://user-images.githubusercontent.com/4305692/75635296-83c5d500-5bda-11ea-9253-13d789613dda.png)
 
-## Ciabatta download
-Download the latest release at https://github.com/writecrow/corpus_text_processor/releases
-The tool does not come with an installer. Instead, just save the .exe file to your Desktop. You can run it from there. 
+After executing the operations on a set of files in a given folder, the Corpus Text Processor provides debugging output, indicating how many files were processed, and which files, if any, had issues.
+
+## Download
+- [Windows version](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta2/CorpusTextProcessor.exe)
+- [Mac version](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg)
+
+### Trouble installing?
+- See [Mac Installation](https://github.com/writecrow/corpus_text_processor/wiki/Mac-Installation)
+- See [Windows Installation](https://github.com/writecrow/corpus_text_processor/wiki/Windows-Installation)
 
 ## Create a top level folder
 Before running the tool, it is recommended that you create a new top level folder to save your processed files to. You can create that folder at the same level of the top level parent directory for the files you wish to process. You don’t need to recreate the subdirectory structure because the Crow corpus processing tool will do this for you. 
