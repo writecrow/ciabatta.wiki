@@ -16,7 +16,7 @@ After running operations on a set of files, the Corpus Text Processor provides d
 
 
 ## Downloading the application
-- [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta2/CorpusTextProcessor.exe) (v1.0-beta2; released February 22, 2020)
+- [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/CorpusTextProcessor.exe) (v1.0-beta3; released February 22, 2020)
 - [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) (v1.0-beta3; released Feburary 29, 2020)
 
 ### Trouble installing?
