@@ -37,6 +37,7 @@ Once the files have been processed (after each processing step), inspect documen
 1. Check for errors in the program’s debug window
 
 2. Determine whether you have the same number of input and output files: 
+   
    a. If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see 
       screenshot below).
 
