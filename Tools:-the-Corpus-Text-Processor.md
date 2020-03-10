@@ -32,8 +32,6 @@ To run the tool, choose the folder that you want to process (below, “Original�
 We recommend running the processes in the order sequentially (Convert to plaintext, Encode to UTF-8 encoding, Standardize non-ASCII characters and remove non-English characters, Remove PDF metadata). In fact, it should be noted that the "Standardize non-ASCII characters and remove non-English characters" process is designed only to work with files already in UTF-8 format. The only exception to this is that you do not generally need to run the “Remove PDF metadata” process. We use this for de-identifying files that will go into the repository as PDFs as well as plain text.
  
 
-INSERT IMAGE HERE
-
 ## Reviewing the results
 Once the files have been processed (after each processing step), inspect documents to ensure proper conversion:
 1. Check for errors in the program’s debug window
