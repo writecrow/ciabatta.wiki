@@ -1,5 +1,5 @@
-**Contents**
-- Description
+****Contents****
+- [Description]
 - [Downloading the application](#downloading-the-application)
   * [Trouble installing?](#trouble-installing-)
 - [Preparing files to be processed](#preparing-files-to-be-processed)
