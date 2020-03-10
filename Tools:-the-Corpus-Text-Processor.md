@@ -1,13 +1,13 @@
 **Contents**
+- Description
 - [Downloading the application](#downloading-the-application)
   * [Trouble installing?](#trouble-installing-)
 - [Preparing files to be processed](#preparing-files-to-be-processed)
 - [Processing a folder of files](#processing-a-folder-of-files)
 - [Reviewing the results](#reviewing-the-results)
 - [Known limitations](#known-limitations)
-
 ***
-
+## Description
 The Corpus Text Processor is a downloadable application for Windows and Mac that provides batched (multiple-files-at-a-time) operations for common corpus processing tasks. The screenshot of the application below shows the four tasks currently available:
 
 ![Screenshot of application UI](https://user-images.githubusercontent.com/4305692/75635296-83c5d500-5bda-11ea-9253-13d789613dda.png)
