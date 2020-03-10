@@ -48,11 +48,15 @@ Once the files have been processed (after each processing step), inspect documen
 3. Check if there are any files that haven’t been processed correctly. Look for files of size 0 bytes or 1 byte. Change your view to list view in order to see the file sizes of all the files in a folder.
 
 4. For any files that have failed to process, troubleshoot a couple of items:
+   
    a. Is it read only? If so, try opening and saving the input file in Word before running the program again. 
+   
    b. Is the file name too long? Try renaming the file, retaining important information in the filename (e.g., 
       name or group number)
+   
    c. Are there special characters in the file name? If a file doesn’t convert, check for special characters in 
-      the file name: colons and other symbols, other language characters, etc. Remove these from the file name and try again. 
+      the file name: colons and other symbols, other language characters, etc. Remove these from the file name and 
+      try again. 
 
 ## Known limitations
 - Text-as-image PDFs are not currently supported for conversion to plaintext. We are in alpha development for a script that uses the Textract OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
