@@ -1,4 +1,4 @@
-***Contents***
+## Contents
 - [Description](#Description)
 - [Downloading the application](#downloading-the-application)
   * [Trouble installing?](#trouble-installing-)
