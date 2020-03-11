@@ -5,6 +5,7 @@
 - [Preparing files to be processed](#preparing-files-to-be-processed)
 - [Processing a folder of files](#processing-a-folder-of-files)
 - [Reviewing the results](#reviewing-the-results)
+- [More help? Video demonstration of how to use the Corpus Text Processor]
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
@@ -56,6 +57,10 @@ Once the files have been processed (after each processing step), inspect documen
    c. Are there special characters in the file name? If a file doesn’t convert, check for special characters in 
       the file name: colons and other symbols, other language characters, etc. Remove these from the file name and 
       try again. 
+
+## More help? Video demonstration of how to use the Corpus Text Processor
+
+Here is a [video demonstration](https://drive.google.com/file/d/1xMiHrJzF1L5kjS3wVGVIF8OmlQQ5iI4q/view) of how to use the Corpus Text Processor. Hope this helps!
 
 ## Known limitations
 - Text-as-image PDFs are not currently supported for conversion to plaintext. We are in alpha development for a script that uses the Textract OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
