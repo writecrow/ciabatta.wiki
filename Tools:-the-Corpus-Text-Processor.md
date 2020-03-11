@@ -5,7 +5,7 @@
 - [Preparing files to be processed](#preparing-files-to-be-processed)
 - [Processing a folder of files](#processing-a-folder-of-files)
 - [Reviewing the results](#reviewing-the-results)
-- [More help? Video demonstration of how to use the Corpus Text Processor]
+- [More help? Video demonstration of how to use the Corpus Text Processor](#more-help-video-demonstration-of-how-to-use-the-corpus-text-processor)
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
