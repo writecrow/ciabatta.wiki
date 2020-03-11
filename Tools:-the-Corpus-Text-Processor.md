@@ -34,9 +34,9 @@ We recommend running the processes in the order sequentially (Convert to plainte
 
 ## Reviewing the results
 Once the files have been processed (after each processing step), inspect documents to ensure proper conversion:
-- Check for errors in the program’s debug window
+1. Check for errors in the program’s debug window
 
-- Determine whether you have the same number of input and output files: 
+2. Determine whether you have the same number of input and output files: 
    
    a. If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see 
       screenshot below).
@@ -45,9 +45,9 @@ Once the files have been processed (after each processing step), inspect documen
   
     b. For Macs, right click and choose “Get Info” to get the number of files
 
-- Check if there are any files that haven’t been processed correctly. Look for files of size 0 bytes or 1 byte. Change your view to list view in order to see the file sizes of all the files in a folder.
+3. Check if there are any files that haven’t been processed correctly. Look for files of size 0 bytes or 1 byte. Change your view to list view in order to see the file sizes of all the files in a folder.
 
-- For any files that have failed to process, troubleshoot a couple of items:
+4. For any files that have failed to process, troubleshoot a couple of items:
    
    a. Is it read only? If so, try opening and saving the input file in Word before running the program again. 
    
