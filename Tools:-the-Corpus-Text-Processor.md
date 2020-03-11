@@ -65,8 +65,7 @@ Once the files have been processed (after each processing step), inspect documen
   * **MacOS**: the built-in `textutil` utility can do this. See the tutorial at https://www.chriswrites.com/convert-txt-rtf-doc-and-docx-files-with-textutil/
   * **Windows**: Zilla word-to-text is a free application. Download at https://download.cnet.com/Zilla-Word-To-Text-Converter/3000-2079_4-75118863.html
 
-
-
+If you have any questions, please contact ().
 
 
 
