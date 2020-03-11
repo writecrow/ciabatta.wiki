@@ -1,5 +1,5 @@
 ## Contents
-- [Getting started](#Getting started)
+- [Getting started](#getting-started)
 - [Downloading the application](#downloading-the-application)
   * [Trouble installing?](#trouble-installing-)
 - [Preparing files to be processed](#preparing-files-to-be-processed)
