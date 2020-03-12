@@ -21,8 +21,8 @@ After running operations on a set of files, Corpus Text Processor provides debug
 - [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) (v1.0-beta3; released Feburary 29, 2020)
 
 ### Trouble installing?
-- See [Mac Installation](https://github.com/writecrow/corpus_text_processor/wiki/Mac-Installation)
 - See [Windows Installation](https://github.com/writecrow/corpus_text_processor/wiki/Windows-Installation)
+- See [Mac Installation](https://github.com/writecrow/corpus_text_processor/wiki/Mac-Installation)
 
 ## Preparing files to be processed
 Before running the tool, place all files to be processed in a specific folder; this can include sub-directories. It is recommended that you then create a new top-level folder to save your processed files to. You can create that folder at the same level of the top-level parent directory for the files you wish to process. You don’t need to recreate the sub-directory structure because the corpus processing tool will do this for you. 
