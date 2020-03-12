@@ -10,7 +10,7 @@ We're just getting started on CIABATTA, so expect more soon. In the meantime, ou
 
 **Contents**
 - Tools
-  * [The Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Tools:-the-Corpus-Text-Processor)
+  * [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Tools:-the-Corpus-Text-Processor)
 
 
 
