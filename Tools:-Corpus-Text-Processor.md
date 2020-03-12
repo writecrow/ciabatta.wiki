@@ -13,7 +13,7 @@ Corpus Text Processor (**to [download here](#installation)** for [**Windows**](h
 
 ![Screenshot of application UI](https://user-images.githubusercontent.com/4305692/75635296-83c5d500-5bda-11ea-9253-13d789613dda.png)
 
-After running operations on a set of files, the Corpus Text Processor provides debugging output that indicates how many files were processed and which files, if any, had issues.
+After running operations on a set of files, Corpus Text Processor provides debugging output that indicates how many files were processed and which files, if any, had issues.
 
 ## Installation
 - [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/CorpusTextProcessor.exe) (v1.0-beta3; released February 22, 2020)
