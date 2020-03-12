@@ -17,7 +17,7 @@ After running operations on a set of files, Corpus Text Processor provides debug
 
 ## Installation
 - [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/CorpusTextProcessor.exe) (v1.0-beta3; released Feburary 29, 2020)
-)
+
 - [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) (v1.0-beta3; released Feburary 29, 2020)
 
 ### Trouble installing?
