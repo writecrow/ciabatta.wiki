@@ -44,6 +44,7 @@ Once the files have been processed (after each processing step), inspect documen
       ![Screenshot of windows text number](https://github.com/writecrow/ciabatta/blob/master/Win%20text%20number.JPG?raw=true)
   
     b. For Macs, right click and choose “Get Info” to get the number of files
+
  ![Screenshot of MAC text number](https://github.com/writecrow/ciabatta/blob/master/Mac%20text%20number.JPG?raw=true)
 
 3. Check if there are any files that haven’t been processed correctly. Look for files of size 0 bytes or 1 byte. Change your view to list view in order to see the file sizes of all the files in a folder.
