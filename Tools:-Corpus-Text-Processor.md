@@ -22,6 +22,7 @@ After running operations on a set of files, Corpus Text Processor provides debug
 
 ### Trouble installing?
 - See [Windows Installation](https://github.com/writecrow/corpus_text_processor/wiki/Windows-Installation)
+
 - See [Mac Installation](https://github.com/writecrow/corpus_text_processor/wiki/Mac-Installation)
 
 ## Preparing files to be processed
