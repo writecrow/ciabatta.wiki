@@ -41,7 +41,7 @@ Once the files have been processed (after each processing step), inspect documen
    a. If you open a folder in Windows File Explorer you can see the number of files in the bottom left corner (see 
       screenshot below).
 
-      ![Screenshot of windows text number
+      ![Screenshot of windows text number]
 (https://github.com/writecrow/ciabatta/blob/master/Win%20text%20number.JPG)
   
     b. For Macs, right click and choose “Get Info” to get the number of files
