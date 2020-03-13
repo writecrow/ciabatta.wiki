@@ -64,7 +64,7 @@ Once the files have been processed (after each processing step), inspect documen
 
 ## More help? Video demonstration of how to use the Corpus Text Processor
 
-Here is a [video demonstration](https://drive.google.com/file/d/1xMiHrJzF1L5kjS3wVGVIF8OmlQQ5iI4q/view) of how to use the Corpus Text Processor. Hope this helps!
+Here is a [video demonstration](https://drive.google.com/file/d/1xMiHrJzF1L5kjS3wVGVIF8OmlQQ5iI4q/view){:target="_blank"} of how to use the Corpus Text Processor. Hope this helps!
 
 ## Known limitations
 - Text-as-image PDFs are not currently supported for conversion to plaintext. We are in alpha development for a script that uses the Textract OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
