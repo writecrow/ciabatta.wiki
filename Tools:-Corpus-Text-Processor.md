@@ -9,16 +9,16 @@
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
-Corpus Text Processor (**to [download here](#installation)** for [**Windows**](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/CorpusTextProcessor.exe) or [**Mac**](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) is a downloadable application for Windows and Mac that provides batched (multiple-files-at-a-time) operations for common corpus processing tasks. The screenshot of the application below shows the four tasks currently available:
+Corpus Text Processor (**to [download here](#installation)** for [**Windows**](https://github.com/writecrow/corpus_text_processor/releases/download/1.0.1/CorpusTextProcessor.exe) or [**Mac**](https://github.com/writecrow/corpus_text_processor/releases/download/1.0.1/MAC_CorpusTextProcessor.pkg) is a downloadable application for Windows and Mac that provides batched (multiple-files-at-a-time) operations for common corpus processing tasks. The screenshot of the application below shows the four tasks currently available:
 
 ![Screenshot of application UI](https://user-images.githubusercontent.com/4305692/75635296-83c5d500-5bda-11ea-9253-13d789613dda.png)
 
 After running operations on a set of files, Corpus Text Processor provides debugging output that indicates how many files were processed and which files, if any, had issues.
 
 ## Installation
-- [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/CorpusTextProcessor.exe) (v1.0-beta3; released Feburary 29, 2020)
+- [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/1.0.1/CorpusTextProcessor.exe) (1.0.1; released April 21, 2020)
 
-- [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/v1.0-beta3/MAC_CorpusTextProcessor.pkg) (v1.0-beta3; released Feburary 29, 2020)
+- [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/1.0.1/MAC_CorpusTextProcessor.pkg) (1.0.1; released April 21, 2020)
 
 ### Trouble installing?
 - See [Windows Installation](https://github.com/writecrow/corpus_text_processor/wiki/Windows-Installation)
