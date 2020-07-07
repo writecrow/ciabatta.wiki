@@ -15,7 +15,7 @@ We're just getting started on CIABATTA, so expect more soon. In the meantime, ou
 - Adding headers and changing filenames 
 - De-identification
   * Manual deidentification
-  * [Automatic deidentification](https://github.com/writecrow/ciabatta/wiki/De-identification-script)
+  * [Automatic deidentification](https://github.com/writecrow/ciabatta/wiki/Automatic-deidentification)
 
 
 
