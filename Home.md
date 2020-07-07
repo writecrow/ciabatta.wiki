@@ -11,6 +11,7 @@ We're just getting started on CIABATTA, so expect more soon. In the meantime, ou
 **Contents**
 - Tools
   * [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Tools:-Corpus-Text-Processor)
+- De-identification
 
 
 
