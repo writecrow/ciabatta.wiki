@@ -13,7 +13,7 @@ We're just getting started on CIABATTA, so expect more soon. In the meantime, ou
 - Conversion to .txt, encoding to utf-8, character standardization
   * [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Tools:-Corpus-Text-Processor)
 - Adding headers and changing filenames 
-- De-identification
+- Deidentification
   * Manual deidentification
   * [Automatic deidentification](https://github.com/writecrow/ciabatta/wiki/Automatic-deidentification)
 
