@@ -17,7 +17,7 @@ From the terminal: Navigate to the ciabatta directory, then in the upper right c
 
 Now navigate to your computer terminal (Windows: Prompt) and run this line:
 
-git clone https://github.com/writecrow/ciabatta.git
+`git clone https://github.com/writecrow/ciabatta.git`
 
 This will download the git directory with the script and the files on your computer. 
 
@@ -27,22 +27,22 @@ cd Desktop
 	
 Navigate inside the automatic_deidentification folder where the script and files are inside ciabatta
 
-On Mac: cd ciabatta/automatic_deidentification
-On Windows: cd ciabatta\automatic_deidentification
+On Mac: `cd ciabatta/automatic_deidentification`
+On Windows: `cd ciabatta\automatic_deidentification`
 
 
 Run this command in your terminal to run the script:
-	python ciabatta_deid.py --directory=files_with_headers
+	`python ciabatta_deid.py --directory=files_with_headers`
 	
 where ciabatta_deid.py is the name of the script, and files_with_headers is the name of the directory with the text files you want to deidentify. After you run the script, you should now have a new folder inside ciabatta called “deidentified”. 
 
-Check and count your files	
+## Check and count your files	
 
-	Make sure all of your files have been processed correctly.
+Make sure all of your files have been processed correctly.
 
-On Mac: ls deidentified/**/**/**/**/**/*.txt | wc -l
+On Mac: `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
-On Windows (PowerShell ISE): ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line
+On Windows (PowerShell ISE): `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
 
 
 
