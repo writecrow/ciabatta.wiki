@@ -22,7 +22,7 @@ This will download the git directory with the script and the files on your compu
 
 Now in your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
 
-cd Desktop
+`cd Desktop`
 	
 Navigate inside the automatic_deidentification folder where the script and files are inside ciabatta
 
