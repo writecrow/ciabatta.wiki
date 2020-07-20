@@ -43,6 +43,8 @@ On Mac: `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
 On Windows (PowerShell ISE): `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
 
+[Return to Home page](https://github.com/writecrow/ciabatta/wiki)
+
 
 
 
