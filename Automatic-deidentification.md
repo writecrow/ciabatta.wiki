@@ -13,9 +13,9 @@ Download the script and the folder with the sample files. There are **two ways**
 * a. From the git website: Navigate to the ciabatta directory, then in the upper right corner click on button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
 
 * b. From the terminal: Navigate to the ciabatta directory, then in the upper right corner click on button and copy the link
-* Now navigate to your computer terminal (Windows: Prompt) and run this line:
+Now navigate to your computer terminal (Windows: Prompt) and run this line:
 
-* `git clone https://github.com/writecrow/ciabatta.git`
+&nbsp`git clone https://github.com/writecrow/ciabatta.git`
 
 * This will download the git directory with the script and the files on your computer. 
 
