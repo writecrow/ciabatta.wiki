@@ -10,9 +10,10 @@ Before you run the deidentification script on your files, you need to make sure 
 ## Running the script
 
 Download the script and the folder with the sample files. There are **two ways** (a and b below) you can download them.
-&nbsp;a. From the git website: Navigate to the ciabatta directory, then in the upper right corner click on button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
 
-&nbsp;b. From the terminal: Navigate to the ciabatta directory, then in the upper right corner click on button and copy the link
+&nbsp; a. From the git website: Navigate to the ciabatta directory, then in the upper right corner click on button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
+
+&nbsp; b. From the terminal: Navigate to the ciabatta directory, then in the upper right corner click on button and copy the link
 Now navigate to your computer terminal (Windows: Prompt) and run this line:
 
 &nbsp;&nbsp;`git clone https://github.com/writecrow/ciabatta.git`
