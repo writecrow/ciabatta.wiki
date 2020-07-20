@@ -2,7 +2,7 @@
 
 The purpose of automatic deidentification is to remove proper names that occur before the body of the text itself because that is where most names are present. To find and remove these names and some other deidentifying information (e.g. emails, student ids), we use regular expressions that match strings that look like proper names, emails, student ids, etc. as the only content on the line.
 
-[Add a screenshot of an example before and after for people to see what happens]
+Here's [an example of a file](https://github.com/writecrow/ciabatta/blob/master/automatic_deidentification/files_with_headers/Fall%201993/ENGL%20101/LN/1/101_LN_1_IRL_1_M_90009_HSW%26W.txt) before the deidentification script was run. And here's [the same file](https://github.com/writecrow/ciabatta/blob/master/manual_deidentification/final_version/Fall%201993/ENGL%20101/LN/1/101_LN_1_IRL_1_M_90009_HSW%26W.txt) after the script was run. 
 
 ## Preparing files to be processed
 
