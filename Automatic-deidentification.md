@@ -6,7 +6,7 @@ The purpose of automatic deidentification is to remove proper names that occur b
 
 ## Preparing files to be processed
 
-Before you run the deidentification script on your files, you need to make sure that you have followed all the previous steps. The most important thing is that punctuation in your files has been standardized, and the files need to be in a .txt format. The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside ciabatta > automatic_deidentification. The folder is called “files with headers” and the Python script is called “ciabatta_deid.py”.
+Before you run the deidentification script on your files, you need to make sure that you have followed all the previous steps. The most important thing is that punctuation in your files has been standardized, and the files need to be in a .txt format. The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside ciabatta > [automatic_deidentification](https://github.com/writecrow/ciabatta/tree/master/automatic_deidentification). The folder is called “[files_with_headers](https://github.com/writecrow/ciabatta/tree/master/automatic_deidentification/files_with_headers)” and the Python script is called “[ciabatta_deid.py](https://github.com/writecrow/ciabatta/blob/master/automatic_deidentification/ciabatta_deid.py)”.
 
 ## Running the script
 
