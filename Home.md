@@ -10,10 +10,10 @@ We're just getting started on CIABATTA, so expect more soon. In the meantime, ou
 
 **Contents**
 
-- Conversion to .txt, encoding to utf-8, character standardization
+- **Step 1.** Conversion to .txt, encoding to utf-8, character standardization
   * [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor)
-- [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/2.-Adding-headers-and-changing-filenames)
-- [Deidentification](https://github.com/writecrow/ciabatta/wiki/2.-Deidentification)
+- **Step 2.** [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/2.-Adding-headers-and-changing-filenames)
+- **Step 3.** [Deidentification](https://github.com/writecrow/ciabatta/wiki/2.-Deidentification)
  
 
 
