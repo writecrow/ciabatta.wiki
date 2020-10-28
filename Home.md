@@ -25,6 +25,3 @@ We're just getting started on CIABATTA, so expect more soon. In the meantime, ou
 
 ***
 
-***
-
-***
