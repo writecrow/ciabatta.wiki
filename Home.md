@@ -5,6 +5,8 @@ CIABATTA provides templates for corpus building -- examples, design patterns, be
 
 We're just getting started on CIABATTA, so expect more soon. In the meantime, our corpus text processing tool and scripts for adding headers and deidentifying data, listed below, are available for use.
 
+We recommend NOT using Safari or Chrome with the Wiki, tools, or github more generally.
+
 
 ***
 
