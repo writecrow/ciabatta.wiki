@@ -4,7 +4,7 @@
   * [Trouble installing?](#trouble-installing-)
 - [Preparing files to be deidentified](#preparing-files-to-be-processed)
 - [Deidentifying a file](#processing-a-file)
-- [Saving a file](#saving-a-file)
+- [Saving a file](#saving-the-file)
 - [More help? Video demonstration of how to use the Deidentification tool](#more-help-video-demonstration-of-how-to-use-the-deidentification-tool)
 - [Known limitations](#known-limitations)
 ***
