@@ -1,7 +1,7 @@
 ## Contents
 - [Getting started](#getting-started)
 - [Installation](#installation)
-  * [Trouble installing?](#trouble-installing-)
+  * [Trouble installing?](#trouble-installing)
 - [Preparing files to be deidentified](#preparing-files-to-be-processed)
 - [Deidentifying a file](#processing-a-file)
 - [Saving a file](#saving-the-file)
