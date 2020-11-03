@@ -6,7 +6,8 @@ Home > Adding Headers > [**Automatic Deidentification**](https://github.com/writ
 - [Getting started](#getting-started)
 - [Downloading the files](#downloading-the-files)
 - [Downloading the script](#downloading-the-script)
-- [Running the script](#running-the-script)
+- [Running the script on Mac](#running-the-script-on-Mac)
+- [Running the script on PC](#running-the-script-on-PC)
 - [Checking and counting your files](#checking-and-counting-your-files)
 
 ## Getting started
