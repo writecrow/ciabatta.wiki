@@ -1,4 +1,4 @@
-[Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor) > Adding Headers > [**Automatic Deidentification**](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
+Home > Adding Headers > [**Automatic Deidentification**](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
 
 # Automatic deidentification 
 
