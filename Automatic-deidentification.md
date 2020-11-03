@@ -1,4 +1,4 @@
-Home(https://github.com/writecrow/ciabatta/wiki) > Adding Headers > [**Automatic Deidentification**](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
+[Home](https://github.com/writecrow/ciabatta/wiki) > Adding Headers > [**Automatic Deidentification**](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
 
 # Automatic deidentification 
 
