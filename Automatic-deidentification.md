@@ -32,7 +32,7 @@ Now navigate to your terminal on a Mac (in Windows, use Command Prompt or Powers
 
 * This will download the git directory with the script and the files on your computer. 
 
-## Running the script
+## Running the script on Mac
 
 Now, in your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
 
@@ -40,29 +40,45 @@ Now, in your terminal, navigate to where your downloaded ciabatta folder is. For
 	
 Navigate inside the automatic_deidentification folder where the script and files are inside ciabatta:
 
-* On Mac: `cd ciabatta/automatic_deidentification`
-
-* On Windows: `cd ciabatta\automatic_deidentification`
+* `cd ciabatta/automatic_deidentification`
 
 Before you run the script, check how many files there are in the folder **files_with_headers** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
 
-* On Mac: `ls files_with_headers/**/**/**/**/*.txt | wc -l`
-
-* On PC: `ls files_with_headers\**\**\**\**\*.txt | Measure-Object -Line`
+* `ls files_with_headers/**/**/**/**/*.txt | wc -l`
 
 NOTE: There should be 40 files in the **files_with_headers** folder.
 
 Now you can run the script with the following command:
 	`python ciabatta_deid.py --directory=files_with_headers`
 
-This is what it looks like on Mac:
+This is what it looks like in your terminal:
 ![](https://github.com/writecrow/ciabatta/blob/master/images/screenshot_mac.png)
 
-This is what it looks like on Windows:
+where ciabatta_deid.py is the name of the script, and files_with_headers is the name of the directory with the text files you want to deidentify. After you run the script, you should now have a new folder inside ciabatta called “deidentified”. 
+
+
+## Running the script on PC
+
+Now, in your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
+
+`cd Desktop`
+	
+Navigate inside the automatic_deidentification folder where the script and files are inside ciabatta:
+
+* `cd ciabatta\automatic_deidentification`
+
+Before you run the script, check how many files there are in the folder **files_with_headers** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
+
+* `ls files_with_headers\**\**\**\**\*.txt | Measure-Object -Line`
+
+NOTE: There should be 40 files in the **files_with_headers** folder.
+
+Now you can run the script with the following command:
+	`python ciabatta_deid.py --directory=files_with_headers`
+
+This is what it looks like:
 ![](https://github.com/writecrow/ciabatta/blob/master/images/Screenshot%20of%20running%20deid%20script%20on%20windows.jpg)
 
-
-	
 where ciabatta_deid.py is the name of the script, and files_with_headers is the name of the directory with the text files you want to deidentify. After you run the script, you should now have a new folder inside ciabatta called “deidentified”. 
 
 ## Checking and counting your files	
