@@ -22,4 +22,23 @@ M is for gender (male)
 10304 is an internal Crow ID
 UA is for the University of Arizona
 
+## Before you run the script
+
+Before you try to run this script, make sure you have the following installed:
+
+
+ If you have Anaconda installed  |  If you have installed Python another way  |
+|--------------------------------|:------------------------------------------:|
+| conda install pandas           |   pip install pandas                       |
+| conda install xlrd             |   pip install xlrd                         |
+| conda install pyyaml           |   pip install pyyaml                       |
+
+
+
+
+
+
+
+
+
 
