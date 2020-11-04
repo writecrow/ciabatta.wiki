@@ -1,3 +1,6 @@
+[Home](https://github.com/writecrow/ciabatta/wiki) > [**Adding Headers**](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > [Automatic Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
+
+
 ## Contents
 
 - [What does the script do?](#what-does-the-script-do?)
