@@ -49,7 +49,7 @@ Adding metadata to your files should come after your corpus files have been conv
 
 Before you run the script, check how many files there are in the folder **standardized/101** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
 
-* `ls standardized/101/**/**/*.txt | wc -l`
+`ls standardized/101/**/**/*.txt | wc -l`
 
 After you’ve downloaded the ciabatta folder (See Downloading the Script section here on how to do that), navigate to metadata subfolder with this command:
 
