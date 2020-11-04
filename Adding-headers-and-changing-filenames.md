@@ -1,8 +1,8 @@
 ## Contents
 
-[What does the script do?](#what-does-the-script-do?)
-
-[Running the script on Mac](#Running-the-script-on-Mac)
+- [What does the script do?](#what-does-the-script-do?)
+- [Before you run the script](#Before-you-run-the-script)
+- [Running the script on Mac](#Running-the-script-on-Mac)
 
 
 ## What does the script do?
