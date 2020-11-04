@@ -3,11 +3,17 @@
 
 ## Contents
 
+- [Before you run this script](#Before-you-run-this-script)
 - [What does the script do?](#what-does-the-script-do?)
 - [Required installations](#Required-installations)
 - [Downloading the script and files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
 
+## Before you run this script
+
+Before you run the deidentification script on your files, you need to make sure that you have followed all the previous steps. 
+
+* Punctuation in your files has been standardized, and the files need to be in a .txt format (For these steps you can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor)).
 
 ## What does the script do?
 The purpose of the header script is to create new filenames that include metadata and add headers with metadata to each file. This way, the metadata information is present in the filename and in the file itself.
