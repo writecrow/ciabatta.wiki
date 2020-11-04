@@ -28,7 +28,7 @@ Now navigate to your terminal on a Mac (in Windows, use Command Prompt or Powers
 
 * `git clone https://github.com/writecrow/ciabatta.git`
 
-* This will download the git directory with the script and the files on your computer. 
+This will download the git directory with the script and the files on your computer. 
 
 ## Running the script on Mac
 
