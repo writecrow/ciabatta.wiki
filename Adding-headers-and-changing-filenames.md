@@ -37,7 +37,12 @@ Before you try to run this script, make sure you have the following installed:
 
 
 ## Running the script on Mac
+
 Adding metadata to your files should come after your corpus files have been converted to .txt, encoded into UTF-8, and standardized to ascii characters (only for English). To do this, use the [Corpus text processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
+
+Before you run the script, check how many files there are in the folder **standardized/101** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
+
+* `ls standardized/101/**/**/*.txt | wc -l`
 
 After you’ve downloaded the ciabatta folder (See Downloading the Script section here on how to do that), navigate to metadata subfolder with this command:
 
@@ -47,6 +52,24 @@ When you’re inside the metadata subfolder, you’re ready to run the script.
 As a reminder, to run the script, you will need two components: a folder with your corpus in .txt files and a spreadsheet with metadata. Here is the command to run the script:
 
 `python ciabatta_headers.py --directory=standardized/101 --master_file=metadata_folder/master_student_data.xlsx`
+
+
+## Running the script on Windows
+Adding metadata to your files should come after your corpus files have been converted to .txt, encoded into UTF-8, and standardized to ascii characters (only for English). To do this, use the [Corpus text processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
+ 
+After you’ve downloaded the ciabatta folder (See Section … on how to do that), navigate to metadata subfolder with this command:
+
+`cd metadata`
+
+When you’re inside the metadata subfolder, you’re ready to run the script. 
+As a reminder, to run the script, you will need two components: a folder with your corpus in .txt files and a spreadsheet with metadata. Here is the command to run the script:
+
+`python ciabatta_headers.py --directory=standardized\101 --master_file=metadata_folder\master_student_data.xlsx`
+
+where directory is the place where you saved your files, and master_file is the path to your metadata spreadsheet.
+Now your metadata folder should have a new folder called files_with_headers. Let’s first run the `ls` command to see if it is there and then visually inspect the folder to make sure that the files have new filenames and headers. 
+
+
 
 
 
