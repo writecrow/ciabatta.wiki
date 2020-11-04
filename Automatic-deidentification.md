@@ -3,7 +3,7 @@
 # Automatic deidentification 
 
 ## Contents
-- [Before you run the script](#Before-you-run-the-script)
+- [Before you run this script](#Before-you-run-this-script)
 - [Getting started](#getting-started)
 - [Downloading the script and the files](#downloading-the-script-and-the-files)
 - [Running the script on Mac](#running-the-script-on-Mac)
