@@ -2,7 +2,7 @@
 
 - [What does the script do?](#what-does-the-script-do?)
 - [Before you run the script](#Before-you-run-the-script)
-- [Downloading the files](#Downloading-the-files)
+- [Downloading the script and files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
 
 
@@ -37,9 +37,11 @@ Before you try to run this script, make sure you have the following installed:
 | `conda install pyyaml`               |   `pip install pyyaml`                           |
 
 
-## Downloading the files
+## Downloading the script and the files
 
 We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside [ciabatta](https://github.com/writecrow/ciabatta) > metadata. The folder is called **standardized**, and the Python script is called **ciabatta_headers.py**. Inside the **standardized** folder there are three course subfolders: 101, 102 and 10600. When you run the script, you need to specify a course subfolder. 
+
+Click [here](https://github.com/writecrow/ciabatta/wiki/Automatic-deidentification#downloading-the-script-and-the-files) for instructions on how to download the ciabatta folder with the script and the files.
 
 ## Running the script on Mac
 
