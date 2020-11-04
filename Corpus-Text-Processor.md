@@ -1,3 +1,7 @@
+[Home](https://github.com/writecrow/ciabatta/wiki) > *Corpus Text Processor* > [Adding Headers](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification) > **Automatic Deidentification**  > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
+
+
+
 ## Contents
 - [Getting started](#getting-started)
 - [Installation](#installation)
