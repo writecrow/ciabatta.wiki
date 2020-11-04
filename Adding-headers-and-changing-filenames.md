@@ -27,7 +27,7 @@ UA is for the University of Arizona
 Before you try to run this script, make sure you have the following installed:
 
 
-| *__If you have Anaconda installed__* | *__If you have installed Python another way__*  |
+| _If you have Anaconda installed _| _If you have installed Python another way_ |
 |--------------------------------------|--------------------------------------------------|
 | `conda install pandas`               |   `pip install pandas`                           |
 | `conda install xlrd`                 |   `pip install xlrd`                             |
