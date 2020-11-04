@@ -25,7 +25,7 @@ M is for gender (male)
 10304 is an internal Crow ID
 UA is for the University of Arizona
 
-## Before you run the script
+## Required installations
 
 Before you try to run this script, make sure you have the following installed:
 
