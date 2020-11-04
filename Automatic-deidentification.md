@@ -26,7 +26,7 @@ a) From the git website: Navigate to the [ciabatta directory](https://github.com
 b) From the terminal: Navigate to the [ciabatta directory](https://github.com/writecrow/ciabatta), then in the upper right corner click on the "Code" button and copy the link.
 Now navigate to your terminal on a Mac (in Windows, use Command Prompt or Powershell) and run this line:
 
-* `git clone https://github.com/writecrow/ciabatta.git`
+`git clone https://github.com/writecrow/ciabatta.git`
 
 This will download the git directory with the script and the files on your computer. 
 
@@ -38,11 +38,11 @@ Now, in your terminal, navigate to where your downloaded ciabatta folder is. For
 	
 Navigate inside the automatic_deidentification folder where the script and files are inside ciabatta:
 
-* `cd ciabatta/automatic_deidentification`
+`cd ciabatta/automatic_deidentification`
 
 Before you run the script, check how many files there are in the folder **files_with_headers** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
 
-* `ls files_with_headers/**/**/**/**/*.txt | wc -l`
+`ls files_with_headers/**/**/**/**/*.txt | wc -l`
 
 NOTE: There should be 40 files in the **files_with_headers** folder.
 
@@ -63,11 +63,11 @@ Now, in your terminal, navigate to where your downloaded ciabatta folder is. For
 	
 Navigate inside the automatic_deidentification folder where the script and files are inside ciabatta:
 
-* `cd ciabatta\automatic_deidentification`
+`cd ciabatta\automatic_deidentification`
 
 Before you run the script, check how many files there are in the folder **files_with_headers** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
 
-* `ls files_with_headers\**\**\**\**\*.txt | Measure-Object -Line`
+`ls files_with_headers\**\**\**\**\*.txt | Measure-Object -Line`
 
 NOTE: There should be 40 files in the **files_with_headers** folder.
 
