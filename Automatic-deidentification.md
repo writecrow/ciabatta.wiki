@@ -4,8 +4,7 @@
 
 ## Contents
 - [Getting started](#getting-started)
-- [Downloading the files](#downloading-the-files)
-- [Downloading the script](#downloading-the-script)
+- [Downloading the script and the files](#downloading-the-script-and-the-files)
 - [Running the script on Mac](#running-the-script-on-Mac)
 - [Running the script on PC](#running-the-script-on-PC)
 - [Checking and counting your files](#checking-and-counting-your-files)
@@ -16,13 +15,11 @@ The purpose of automatic deidentification is to remove proper names that occur b
 
 Here's [an example of a file](https://github.com/writecrow/ciabatta/blob/master/automatic_deidentification/files_with_headers/Fall%201993/ENGL%20101/LN/1/101_LN_1_IRL_1_M_90009_HSW%26W.txt) before the deidentification script was run. And here's [the same file](https://github.com/writecrow/ciabatta/blob/master/manual_deidentification/manual_deidentification_demo_data/Fall%201993/ENGL%20101/LN/1/101_LN_1_IRL_1_M_90009_HSW%26W.txt) after the script was run. You can see that the name _Malik Parrish A_ before the main body of the text was removed.
 
-## Downloading the files
+## Downloading the script and the files
 
 We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside [ciabatta](https://github.com/writecrow/ciabatta) > automatic_deidentification. The folder is called **files_with_headers** and the Python script is called **ciabatta_deid.py**.
 
-## Downloading the script
-
-Download the script and the folder with the sample files. There are **two ways** (a and b below) you can download them.
+There are **two ways** (a and b below) you can download them.
 
 a) From the git website: Navigate to the [ciabatta directory](https://github.com/writecrow/ciabatta), then in the upper right corner click on the "Code" button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
 
