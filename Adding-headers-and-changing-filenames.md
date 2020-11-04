@@ -1,7 +1,7 @@
 ## Contents
 
 - [What does the script do?](#what-does-the-script-do?)
-- [Before you run the script](#Before-you-run-the-script)
+- [Required installations](#Required-installations)
 - [Downloading the script and files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
 
