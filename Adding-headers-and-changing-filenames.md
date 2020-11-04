@@ -27,11 +27,11 @@ UA is for the University of Arizona
 Before you try to run this script, make sure you have the following installed:
 
 
-| If you have Anaconda installed |  If you have installed Python another way  |
-|--------------------------------|--------------------------------------------|
-| conda install pandas           |   pip install pandas                       |
-| conda install xlrd             |   pip install xlrd                         |
-| conda install pyyaml           |   pip install pyyaml                       |
+| *__If you have Anaconda installed__* |  *__If you have installed Python another way__*  |
+|--------------------------------------|--------------------------------------------------|
+| `conda install pandas`               |   `pip install pandas`                           |
+| `conda install xlrd`                 |   `pip install xlrd`                             |
+| `conda install pyyaml`               |   `pip install pyyaml`                           |
 
 
 
