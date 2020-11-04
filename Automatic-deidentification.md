@@ -3,11 +3,16 @@
 # Automatic deidentification 
 
 ## Contents
+- [Before you run the script](#Before-you-run-the-script)
 - [Getting started](#getting-started)
 - [Downloading the script and the files](#downloading-the-script-and-the-files)
 - [Running the script on Mac](#running-the-script-on-Mac)
 - [Running the script on PC](#running-the-script-on-PC)
 - [Checking and counting your files](#checking-and-counting-your-files)
+
+## Before you run the script
+
+Before you run the deidentification script on your files, you need to make sure that you have followed all the previous steps. The most important thing is that punctuation in your files has been standardized, and the files need to be in a .txt format (For these steps you can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor)). The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. 
 
 ## Getting started
 
@@ -86,11 +91,6 @@ Make sure all of your files have been processed correctly.
 On Mac: `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
 On Windows (PowerShell ISE): `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
-
-
-## Next steps: preparing your files to be processed
-
-Before you run the deidentification script on your files, you need to make sure that you have followed all the previous steps. The most important thing is that punctuation in your files has been standardized, and the files need to be in a .txt format (For these steps you can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor)). The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. 
 
 [Return to Home page](https://github.com/writecrow/ciabatta/wiki)
 
