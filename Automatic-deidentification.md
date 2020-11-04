@@ -18,8 +18,6 @@ Before you run the deidentification script on your files, you need to make sure 
 
 * Filenames have been standardized and headers with metadata information have been added to your files. (For these steps you can use our [Filename and Header Script](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)).
 
-
-
 The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. 
 
 ## Getting started
@@ -100,7 +98,7 @@ On Mac: `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
 On Windows (PowerShell ISE): `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
 
-[Return to Home page](https://github.com/writecrow/ciabatta/wiki)
+Return to [Home page](https://github.com/writecrow/ciabatta/wiki)
 
 
 
