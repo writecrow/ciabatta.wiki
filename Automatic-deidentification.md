@@ -100,7 +100,7 @@ On Windows (PowerShell ISE): `ls deidentified\**\**\**\**\**\*.txt | Measure-Obj
 
 ## Next steps 
 
-The automatic deidentification script that you just used helped with removing proper names that occur before the body of the text itself. However, student and instructor names can appear in the body of the text. To remove names in the body of the text, you can use our [Manual Deidentification Tool](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
+The automatic deidentification script that you just used helped with removing proper names that occur before the body of the text itself. However, student and instructor names can appear in the body of the text. To remove names in the body of the text, you can use our [Manual Deidentification Tool](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification).
 
 Return to [Home page](https://github.com/writecrow/ciabatta/wiki)
 
