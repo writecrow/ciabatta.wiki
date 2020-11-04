@@ -34,8 +34,7 @@ Before you try to run this script, make sure you have the following installed:
 | `conda install xlrd`                 |   `pip install xlrd`                             |
 <tr></tr>
 | `conda install pyyaml`               |   `pip install pyyaml`                           |
-
-
+<tr></tr>
 
 
 
