@@ -63,6 +63,9 @@ As a reminder, to run the script, you will need two components: a folder with yo
 
 `python ciabatta_headers.py --directory=standardized/101 --master_file=metadata_folder/master_student_data.xlsx`
 
+Now check how many files are in the new folder **files_with_headers**. To count the number of files, run the following command:
+
+`ls files_with_headers/**/**/**/**/*.txt | wc -l`
 
 ## Running the script on Windows
 Adding metadata to your files should come after your corpus files have been converted to .txt, encoded into UTF-8, and standardized to ascii characters (only for English). To do this, use the [Corpus text processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
