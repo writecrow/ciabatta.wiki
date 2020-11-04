@@ -1,4 +1,4 @@
-[Home](https://github.com/writecrow/ciabatta/wiki) > [Adding Headers](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [**Automatic Deidentification**](https://github.com/writecrow/ciabatta/wiki/Deidentification) > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
+[Home](https://github.com/writecrow/ciabatta/wiki) > [Adding Headers](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification) > **Automatic Deidentification**  > [Manual Deidentification](https://github.com/writecrow/ciabatta/wiki/Manual-deidentification)
 
 # Automatic deidentification 
 
