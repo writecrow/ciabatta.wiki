@@ -1,4 +1,4 @@
-[Home](https://github.com/writecrow/ciabatta/wiki) > **Corpus Text Processor** > [Adding headers](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
+[Home](https://github.com/writecrow/ciabatta/wiki) > **Corpus Text Processor** > [Adding Headers](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
 
 
 
@@ -81,6 +81,8 @@ Here is a [video demonstration](https://drive.google.com/file/d/1xMiHrJzF1L5kjS3
   * **MacOS**: the built-in `textutil` utility can do this. See the tutorial at https://www.chriswrites.com/convert-txt-rtf-doc-and-docx-files-with-textutil/
   * **Windows**: Zilla word-to-text is a free application. Download at https://download.cnet.com/Zilla-Word-To-Text-Converter/3000-2079_4-75118863.html
 - Currently the program only works with English. We have plans for developing a tool that will work with Portuguese and Russian in the future.
+
+Return to [Home page](https://github.com/writecrow/ciabatta/wiki)
 
 
 
