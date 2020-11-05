@@ -8,6 +8,7 @@
 - [Required installations](#Required-installations)
 - [Downloading the script and files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
+- [Running the script on Windows](#Running-the-script-on-Windows)
 
 ## Before you run this script
 
