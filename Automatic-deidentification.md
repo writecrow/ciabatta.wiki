@@ -7,7 +7,9 @@
 - [Getting started](#getting-started)
 - [Downloading the script and the files](#downloading-the-script-and-the-files)
 - [Running the script on Mac](#running-the-script-on-Mac)
+* [More help? Video on how to run the script on Mac](More-help?-Video-on-how-to-run-the-script-on-Mac)
 - [Running the script on PC](#running-the-script-on-PC)
+* [More help? Video on how to run the script on PC](More-help?-Video-on-how-to-run-the-script-on-PC)
 - [Next steps](#Next-steps)
 
 
@@ -68,6 +70,9 @@ where ciabatta_deid.py is the name of the script, and files_with_headers is the 
 
 `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
+### More help? Video on how to run the script on Mac
+Here is a video demonstration of how to run the automatic deidentification on Mac. Hope this helps!
+
 ## Running the script on PC (PowerShell ISE)
 
 Now, in your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
@@ -94,6 +99,9 @@ where ciabatta_deid.py is the name of the script, and files_with_headers is the 
 Make sure all of your files have been processed correctly with this command:
 
 `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
+
+### More help? Video on how to run the script on PC
+Here is a video demonstration of how to run the automatic deidentification on PC. Hope this helps!
 
 ## Next steps 
 
