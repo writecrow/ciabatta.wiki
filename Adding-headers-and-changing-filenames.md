@@ -92,7 +92,7 @@ As a reminder, to run the script, you will need two components: a folder with yo
 where directory is the place where you saved your files, and master_file is the path to your metadata spreadsheet.
 Now your metadata folder should have a new folder called files_with_headers. Let’s first run the `ls` command to see if it is there and then visually inspect the folder to make sure that the files have new filenames and headers. Also, check how many files are in the new folder **files_with_headers**. To count the number of files, run the following command:
 
-`ls files_with_headers/**/**/**/**/*.txt | Measure-Object -Line
+`ls files_with_headers/**/**/**/**/*.txt | Measure-Object -Line`
 
 Return to [Home page](https://github.com/writecrow/ciabatta/wiki)
 
