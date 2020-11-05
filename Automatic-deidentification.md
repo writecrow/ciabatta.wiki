@@ -7,9 +7,9 @@
 - [Getting started](#getting-started)
 - [Downloading the script and the files](#downloading-the-script-and-the-files)
 - [Running the script on Mac](#running-the-script-on-Mac)
-  * [More help? Video on how to run the script on Mac](More-help?-Video-on-how-to-run-the-script-on-Mac)
+  * [More help? Video on how to run the script on Mac](#More-help?-Video-on-how-to-run-the-script-on-Mac)
 - [Running the script on PC](#running-the-script-on-PC)
-  * [More help? Video on how to run the script on PC](More-help?-Video-on-how-to-run-the-script-on-PC)
+  * [More help? Video on how to run the script on PC](#More-help?-Video-on-how-to-run-the-script-on-PC)
 - [Next steps](#Next-steps)
 
 
