@@ -8,7 +8,8 @@
 - [Downloading the script and the files](#downloading-the-script-and-the-files)
 - [Running the script on Mac](#running-the-script-on-Mac)
 - [Running the script on PC](#running-the-script-on-PC)
-- [Checking and counting your files](#checking-and-counting-your-files)
+- [Next steps](#Next-steps)
+
 
 ## Before you run this script
 
@@ -63,10 +64,11 @@ Now you can run the script with the following command:
 This is what it looks like in your terminal:
 ![](https://github.com/writecrow/ciabatta/blob/master/images/screenshot_mac.png)
 
-where ciabatta_deid.py is the name of the script, and files_with_headers is the name of the directory with the text files you want to deidentify. After you run the script, you should now have a new folder inside ciabatta called “deidentified”. 
+where ciabatta_deid.py is the name of the script, and files_with_headers is the name of the directory with the text files you want to deidentify. After you run the script, you should now have a new folder inside ciabatta called “deidentified”. Make sure all of your files have been processed correctly with this command:
 
+`ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
-## Running the script on PC
+## Running the script on PC (PowerShell ISE)
 
 Now, in your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
 
@@ -89,14 +91,9 @@ This is what it looks like:
 ![](https://github.com/writecrow/ciabatta/blob/master/images/Screenshot%20of%20running%20deid%20script%20on%20windows.jpg)
 
 where ciabatta_deid.py is the name of the script, and files_with_headers is the name of the directory with the text files you want to deidentify. After you run the script, you should now have a new folder inside ciabatta called “deidentified”. 
+Make sure all of your files have been processed correctly with this command:
 
-## Checking and counting your files	
-
-Make sure all of your files have been processed correctly.
-
-On Mac: `ls deidentified/**/**/**/**/**/*.txt | wc -l`
-
-On Windows (PowerShell ISE): `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
+`ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
 
 ## Next steps 
 
