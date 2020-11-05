@@ -5,7 +5,7 @@
 ## Contents
 - [Getting started](#getting-started)
 - [Installation](#installation)
-  * [Trouble installing?](#trouble-installing-)
+  * [Trouble installing?](#trouble-installing)
 - [Preparing files to be processed](#preparing-files-to-be-processed)
 - [Processing a folder of files](#processing-a-folder-of-files)
 - [Reviewing the results](#reviewing-the-results)
