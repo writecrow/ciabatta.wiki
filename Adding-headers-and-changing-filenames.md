@@ -83,7 +83,7 @@ After you’ve downloaded the ciabatta folder (See Section … on how to do that
 
 When you’re inside the metadata subfolder, you’re ready to run the script. Before you run the script, check how many files there are in the folder **standardized/101** to make sure that it is the same number of files after you run the script. To count the number of files, run the following command:
 
-`ls standardized/101/**/**/*.txt | Measure-Object -Line
+`ls standardized/101/**/**/*.txt | Measure-Object -Line`
 
 As a reminder, to run the script, you will need two components: a folder with your corpus in .txt files and a spreadsheet with metadata. Here is the command to run the script:
 
