@@ -11,21 +11,22 @@
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
-The deidentification tool is a downloadable and web-based application for Windows and Mac that provides an interface for deidentifying information from texts such as names, titles, and other identifiable information. The interface allows users to replace identifying information with a tag such as <name>, <place>, etc.
+The deidentification tool is a downloadable and web-based application for Windows and Mac that provides an interface for deidentifying information from texts such as names, titles, and other identifiable information. The interface allows users to replace identifying information with a tag such as \<name\>, \<place\>, etc.
 
 After deidentifying a file, users can then save the file for use in their corpus.
 
 ## Installation
+There are two ways to use the deidentification tool: online or offline. 
 
+For online use, simply visit [this link](http://htmlpreview.github.io/?https://github.com/writecrow/ciabatta/blob/master/manual_deidentification/interactive_de-identifying_tool/index.html)
 
-### Trouble installing?
-
+For offline use, download the zipped file from CIABATTA > [manual_deidentification](https://github.com/writecrow/ciabatta/tree/master/manual_deidentification)> interactive_deidentifying_tool.zip
 
 ## Preparing files to be deidentified
-Before running the deidentification tool, make sure that your texts are in txt format, utf8 encoded, and cleaned of non-ASCII characters. You can use our Corpus Text Processor to perform these steps. We also recommend that you create an empty folder structure that duplicates the folder structure where you have stored your files.
+Before running the deidentification tool, make sure that your texts are in .txt format, UTF8 encoded, and cleaned of non-ASCII characters. You can use our Corpus Text Processor to perform these steps. We also recommend that you create an empty folder structure that duplicates the folder structure where you have stored your files.
 
 ## Deidentifying a file
-To use the tool, choose the file that you want to deidentify. The tool will highlight all words that are potential names (i.e., all capitalized words). Click on the word you wish to deidentify and choose the appropriate tag (e.g., <name>) from the menu on the right. Continue this process until you have deidentified the entire file. If you see a name that is not capitalized, you can click on that word and add the appropriate tag as well.
+To use the tool, choose the file that you want to deidentify. The tool will highlight all words that are potential names (i.e., all capitalized words). Click on the word you wish to deidentify and choose the appropriate tag (e.g., \<name\>) from the menu on the right. Continue this process until you have deidentified the entire file. If you see a name that is not capitalized, you can click on that word and add the appropriate tag as well.
 
 ## Saving the file
 Once you have deidentified the file, 
