@@ -11,7 +11,7 @@
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
-The deidentification tool is a downloadable and web-based application for Windows and Mac that provides an interface for deidentifying information from texts such as names, titles, and other identifiable information. The interface allows users to replace identifying information with a tag such as \<name\>, \<place\>, etc.
+The deidentification tool is a downloadable and web-based application for Windows and Mac that provides an interface for deidentifying information from texts such as names, titles, and other identifiable information. The interface allows users to replace identifying information with a tag such as \<name\>, \<place\>, etc. This tool is usually used after the automatic deidentification script has been run. The manual tool is necessary for ensuring names and other identifying information is 
 
 After deidentifying a file, users can then save the file for use in their corpus.
 
