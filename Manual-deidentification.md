@@ -11,7 +11,7 @@
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
-The deidentification tool is a downloadable and web-based application for Windows and Mac that provides an interface for deidentifying information from texts such as names, titles, and other identifiable information. The interface allows users to replace identifying information with a tag such as \<name\>, \<place\>, etc. This tool is usually used after the automatic deidentification script has been run. The manual tool is necessary for ensuring names and other identifying information is 
+The deidentification tool is a downloadable and web-based application for Windows and Mac that provides an interface for deidentifying information from texts such as names, titles, and other identifiable information. The interface allows users to replace identifying information with a tag such as \<name\>, \<place\>, etc. This tool is usually used after the automatic deidentification script has been run. The manual tool is necessary for ensuring names and other identifying information are removed, if this is a concern (e.g., you are planning to share data).
 
 After deidentifying a file, users can then save the file for use in their corpus.
 
@@ -29,7 +29,7 @@ Before running the deidentification tool, make sure that your texts are in .txt 
 To use the tool, choose the file that you want to deidentify. The tool will highlight all words that are potential names (i.e., all capitalized words). Click on the word you wish to deidentify and choose the appropriate tag (e.g., \<name\>) from the menu on the right. Continue this process until you have deidentified the entire file. If you see a name that is not capitalized, you can click on that word and add the appropriate tag as well.
 
 ## Saving the file
-Once you have deidentified the file, 
+Once you have deidentified the file, click on "Download file" and navigate to where you would like to save the file. Note that the file now has the extension "_deidentified" added to your original filename. 
 
 ## More help? Video demonstration of how to use the Deidentification tool
 
