@@ -15,11 +15,7 @@
 
 ## Before you run this script
 
-Before you run the deidentification script on your files, you need to make sure that you have followed all the previous steps. 
-
-* Punctuation in your files has been standardized, and the files need to be in a .txt format (For these steps you can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor)).
-
-* Filenames have been standardized and headers with metadata information have been added to your files. (For these steps you can use our [Filename and Header Script](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)).
+Before running the deidentification tool, make sure that your texts are in .txt format, UTF8 encoded, and cleaned of non-ASCII characters. You can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor) to perform these steps. We also recommend that you create an empty folder structure that duplicates the folder structure where you have stored your files.
 
 The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. 
 
