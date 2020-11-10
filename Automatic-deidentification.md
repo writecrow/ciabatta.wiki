@@ -15,7 +15,7 @@
 
 ## Before you run this script
 
-Before running the deidentification tool, make sure that your texts are in .txt format, UTF8 encoded, and cleaned of non-ASCII characters. You can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/1.-Tools:-Corpus-Text-Processor) to perform these steps. We also recommend that you create an empty folder structure that duplicates the folder structure where you have stored your files.
+Before running the deidentification tool, make sure that your texts are in .txt format, UTF8 encoded, and cleaned of non-ASCII characters. You can use our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor) to perform these steps. We also recommend that you create an empty folder structure that duplicates the folder structure where you have stored your files.
 
 The script takes in folders with subfolders and creates a new folder called  “deidentified”, which will replicate the original folder structure. 
 
