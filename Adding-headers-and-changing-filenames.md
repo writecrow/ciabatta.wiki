@@ -6,7 +6,6 @@
 - [Before you run this script](#Before-you-run-this-script)
 - [Getting started](#Getting-started)
   * [More help?](#more-help)
-
 - [Required installations](#Required-installations)
 - [Downloading the script and files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
