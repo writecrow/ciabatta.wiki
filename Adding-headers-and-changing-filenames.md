@@ -34,6 +34,10 @@ Before showing you how to run the script, we will provide some definitions of we
 > * 10304 is an internal Crow ID
 > * UA is for the University of Arizona
 
+For a video demo:
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
+
 ## Required installations
 
 Before you try to run this script, make sure you have the following installed:
