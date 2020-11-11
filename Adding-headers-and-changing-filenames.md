@@ -1,6 +1,3 @@
-[Home](https://github.com/writecrow/ciabatta/wiki) > **Adding Headers** > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification)
-
-
 ## Contents
 
 - [Before you run this script](#Before-you-run-this-script)
@@ -57,8 +54,6 @@ Before you try to run this script, make sure you have the following installed:
 ## Downloading the script and the files
 
 We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside [ciabatta](https://github.com/writecrow/ciabatta) > metadata. The folder is called **standardized**, and the Python script is called **ciabatta_headers.py**. Inside the **standardized** folder there are three course subfolders: 101, 102 and 10600. When you run the script, you need to specify a course subfolder. 
-
-Click [here](https://github.com/writecrow/ciabatta/wiki/Automatic-deidentification#downloading-the-script-and-the-files) for the instructions on how to download the ciabatta folder with the script and the files.
 
 ## Running the script on Mac
 
