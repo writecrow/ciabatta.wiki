@@ -5,6 +5,8 @@
 
 - [Before you run this script](#Before-you-run-this-script)
 - [Getting started](#Getting-started)
+  * [More help?](#more-help)
+
 - [Required installations](#Required-installations)
 - [Downloading the script and files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
@@ -34,8 +36,9 @@ Before showing you how to run the script, we will provide some definitions of we
 > * 10304 is an internal Crow ID
 > * UA is for the University of Arizona
 
+### More help?
 
-For more information, go to our Youtube Channel.
+For a video demonstration, go to our Youtube Channel.
 
 [![click for video](https://img.youtube.com/vi/HCHNs4JTqvA/sddefault.jpg)](https://www.youtube.com/watch?v=HCHNs4JTqvA)
 
