@@ -64,7 +64,7 @@ where ciabatta_deid.py is the name of the script, and files_with_headers is the 
 
 `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
-### Video demonstration
+### Video demonstration for Mac
 Here is [a video demonstration](https://www.youtube.com/watch?v=mSH9NSCpWa4) of how to run the automatic deidentification on Mac. Hope this helps!
 
 ## Running the script on PC (PowerShell ISE)
@@ -94,7 +94,7 @@ Make sure all of your files have been processed correctly with this command:
 
 `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
 
-### More help? Video on how to run the script on PC
+### Video demonstration for PC
 Here is a video demonstration of how to run the automatic deidentification on PC. Hope this helps!
 
 ## Next steps 
