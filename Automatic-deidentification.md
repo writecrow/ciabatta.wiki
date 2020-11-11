@@ -1,5 +1,3 @@
-[Home](https://github.com/writecrow/ciabatta/wiki) > [Adding Headers](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification) > **Automatic Deidentification**
-
 # Automatic deidentification 
 
 ## Contents
