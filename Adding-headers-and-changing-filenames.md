@@ -38,7 +38,7 @@ Before showing you how to run the script, we will provide some definitions of we
 
 ### More help?
 
-For a video demonstration, go to our Youtube Channel.
+For a video demonstration, click below.
 
 [![click for video](https://img.youtube.com/vi/HCHNs4JTqvA/sddefault.jpg)](https://www.youtube.com/watch?v=HCHNs4JTqvA)
 
