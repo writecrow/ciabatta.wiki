@@ -36,7 +36,7 @@ Before showing you how to run the script, we will provide some definitions of we
 
 For a video demonstration, click below.
 
-[![click for video](https://img.youtube.com/vi/HCHNs4JTqvA/sddefault.jpg)](https://www.youtube.com/watch?v=HCHNs4JTqvA)
+[![click for video](https://img.youtube.com/vi/HCHNs4JTqvA/mqdefault.jpg)](https://www.youtube.com/watch?v=HCHNs4JTqvA)
 
 
 ## Required installations
