@@ -1,4 +1,4 @@
-``[Home](https://github.com/writecrow/ciabatta/wiki) > **Adding Headers** > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification)
+[Home](https://github.com/writecrow/ciabatta/wiki) > **Adding Headers** > [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification)
 
 
 ## Contents
