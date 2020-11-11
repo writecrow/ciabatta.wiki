@@ -35,9 +35,9 @@ Before showing you how to run the script, we will provide some definitions of we
 > * UA is for the University of Arizona
 
 
-For a video demo, click 
+For more information, go to our Youtube Channel.
 
-[!(https://img.youtube.com/vi/HCHNs4JTqvA/sddefault.jpg)](https://www.youtube.com/watch?v=HCHNs4JTqvA)
+[![click for video](https://img.youtube.com/vi/HCHNs4JTqvA/sddefault.jpg)](https://www.youtube.com/watch?v=HCHNs4JTqvA)
 
 
 ## Required installations
