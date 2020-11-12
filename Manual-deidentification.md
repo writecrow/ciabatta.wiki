@@ -35,7 +35,7 @@ Here is a [video demonstration] of how to use the Deidentification tool.
 
 ## Known limitations
 
-
+In non-tokenized files, the replacement (e.g., <name>) will replace punctuation when the punctuation is part of the word (e.g., I talked to John. --- John. is replaced by <name> because John. is seen as one token).
 
 
 
