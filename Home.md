@@ -12,10 +12,17 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 **Contents**
 
+- Why build a corpus? Key considerations before you start
+- CIABATTA overview
+- IRB considerations
+- Collecting data
+- Organizing your data
 - Conversion to .txt, encoding to utf-8, character standardization
   * [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
+  * Manually converting your data
+- Preparing metadata
 - [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
-- [Deidentification](https://github.com/writecrow/ciabatta/wiki/Deidentification)
+- [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentification)
  
 
 
