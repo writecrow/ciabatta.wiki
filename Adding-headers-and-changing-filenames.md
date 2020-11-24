@@ -74,7 +74,7 @@ Before you run the script, check how many files there are in the folder **standa
 
 `ls standardized/101/**/**/*.txt | wc -l`
 
-After you’ve downloaded the ciabatta folder (See Downloading the Script section here on how to do that), navigate to metadata subfolder with this command:
+After you’ve downloaded the ciabatta folder (See [Downloading the script and files](#Downloading-the-script-and-the-files)), navigate to metadata subfolder with this command:
 
 `cd metadata`
 
