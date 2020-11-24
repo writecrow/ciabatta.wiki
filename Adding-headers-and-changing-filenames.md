@@ -54,6 +54,10 @@ Before you try to run this script, make sure you have the following installed:
 
 We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside [ciabatta](https://github.com/writecrow/ciabatta) > metadata. The folder is called **standardized**, and the Python script is called **ciabatta_headers.py**. Inside the **standardized** folder there are three course subfolders: 101, 102 and 10600. When you run the script, you need to specify a course subfolder. 
 
+Here's what the folder structure inside the **ciabatta** folder looks like:
+
+![](https://github.com/writecrow/ciabatta/blob/master/images/ciabatta_folder_structure.png)
+
 There are **two ways** (a and b below) you can download them.
 
 a) From the git website: Navigate to the [ciabatta directory](https://github.com/writecrow/ciabatta), then in the upper right corner click on the "Code" button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
