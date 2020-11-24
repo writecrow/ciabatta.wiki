@@ -1,3 +1,10 @@
+## Contents
+
+- [Getting started](#Getting-started)
+- [Crow example](#Crow-example)
+- [More info? Video on organizing your data](#More-info?-Video-on-organizing-your-data)
+- [Next steps](#Next-steps)
+
 ## Getting started
 
 After you have collected your data, an essential step is to organize it in a consistent way for you to locate the data easily and that aligns with categories that you are interested in (e.g., organizing by assignment and/or draft). 
