@@ -20,7 +20,7 @@ Before showing you how to run the script, we will provide some definitions of we
 
 * Headers. We use headers to store the metadata information mentioned above in each text in our corpus. For Crow, we add the metadata for a text between <> on the top of the text. Here is an example of a file header: 
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/headers_example.png" width="550" height="300">
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/headers_example.png" width="600" height="300">
 
 * Filename. The script standardizes the filenames to include codes that reflect information in your metadata. In Crow, our standard filename looks like this: 106_PS_1_SAU_1_M_10304_UA.txt, where:
 
