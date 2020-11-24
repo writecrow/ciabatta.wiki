@@ -16,7 +16,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 - CIABATTA overview
 - IRB considerations
 - Collecting data
-- Organizing your data
+- [Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
 - Converting your data to .txt, encoding to utf-8, character standardization
   * Automatic processing with our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
   * Manually converting your data
