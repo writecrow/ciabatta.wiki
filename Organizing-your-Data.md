@@ -17,7 +17,7 @@ The data in Crow is collected on a semester basis from different classes, taught
 
 Note that within the semester level, we have a folder with original students’ files in either PDF or Word format that we collect from instructors. 
 
-To see a more concrete example of the folder structure, here’s an example from the ciabatta demo data that we have provided:
+To see a more concrete example of the folder structure, here’s an example from the ciabatta demo data that we have provided: ![](https://github.com/writecrow/ciabatta/blob/master/images/Organize-your-data-example.png)
 
 
 where 
@@ -30,3 +30,11 @@ where
         * **PRD1** is a combination code for Portfolio Reflection (PR) and draft 1 (D1)
         * **PRDF** is a combination code for Portfolio Reflection (PR) and final draft (DF)
     * **102** is course number
+
+## More info? Video on organizing your data
+
+Here’s a demonstration video on why and how to organize your data for a corpus.
+
+## Next steps
+
+Now that your data is organized, you are ready to begin preparing your data in a machine readable format (e.g., converting to .txt) and cleaning it up (e.g., encoding to UTF-8 and standardizing). For these steps, you can use the [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
