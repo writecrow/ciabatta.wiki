@@ -18,7 +18,6 @@ Before showing you how to run the script, we will provide some definitions of we
 
 * Metadata: metadata is all the information you have about the texts in your corpus that you would like to keep, for instance, the college, the type of assignment, the student’s proficiency, etc. Here’s an example of some columns from the demo data metadata spreadsheet: ![](https://github.com/writecrow/ciabatta/blob/master/images/metadata_spreadsheet.png)
 
-
 * Headers. We use headers to store the metadata information mentioned above in each text in our corpus. For Crow, we add the metadata for a text between <> on the top of the text. Here is an example of a file header: ![](https://github.com/writecrow/ciabatta/blob/master/images/headers_example.png)
 
 * Filename. The script standardizes the filenames to include codes that reflect information in your metadata. In Crow, our standard filename looks like this: 106_PS_1_SAU_1_M_10304_UA.txt, where:
@@ -54,6 +53,18 @@ Before you try to run this script, make sure you have the following installed:
 ## Downloading the script and the files
 
 We have included a folder with some sample files for you to run the script on. Both the folder and the script are inside [ciabatta](https://github.com/writecrow/ciabatta) > metadata. The folder is called **standardized**, and the Python script is called **ciabatta_headers.py**. Inside the **standardized** folder there are three course subfolders: 101, 102 and 10600. When you run the script, you need to specify a course subfolder. 
+
+There are **two ways** (a and b below) you can download them.
+
+a) From the git website: Navigate to the [ciabatta directory](https://github.com/writecrow/ciabatta), then in the upper right corner click on the "Code" button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
+
+b) From the terminal: Navigate to the [ciabatta directory](https://github.com/writecrow/ciabatta), then in the upper right corner click on the "Code" button and copy the link.
+Now navigate to your terminal on a Mac (in Windows, use Command Prompt or Powershell) and run this line:
+
+`git clone https://github.com/writecrow/ciabatta.git`
+
+This will download the git directory with the script and the files on your computer. 
+
 
 ## Running the script on Mac
 
