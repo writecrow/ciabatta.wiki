@@ -45,4 +45,4 @@ Here’s a demonstration video on why and how to organize your data for a corpus
 
 ## Next steps
 
-Now that your data is organized, you are ready to begin preparing your data in a machine readable format (e.g., converting to .txt) and cleaning it up (e.g., encoding to UTF-8 and standardizing). For these steps, you can use the [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
+Now that your data is organized, you are ready to begin preparing your data in a machine readable format (converting to .txt) and cleaning it up (encoding to UTF-8 and standardizing). For these steps, you can use the [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
