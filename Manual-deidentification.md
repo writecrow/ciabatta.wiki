@@ -16,7 +16,7 @@ After deidentifying a file, users can then save the file for use in their corpus
 ## Installation
 There are two ways to use the deidentification tool: online or offline. 
 
-For online use, simply visit [this link](http://htmlpreview.github.io/?https://github.com/writecrow/ciabatta/blob/master/manual_deidentification/interactive_de-identifying_tool/index.html)
+For online use, simply visit [this link](http://htmlpreview.github.io/?https://github.com/writecrow/ciabatta/blob/master/manual_deidentification/interactive_de-identifying_tool/index.html).
 
 For offline use, download the zipped file from CIABATTA > [manual_deidentification](https://github.com/writecrow/ciabatta/tree/master/manual_deidentification) > interactive_deidentifying_tool.zip
 
@@ -36,8 +36,3 @@ Here is a [video demonstration](https://www.youtube.com/watch?v=L2_b8xyMnU0&list
 ## Known limitations
 
 In non-tokenized files, the replacement (e.g., \<name>) will replace punctuation when the punctuation is part of the word (e.g., I talked to John. --- John. is replaced by \<name> because John. is seen as one token).
-
-
-
-
-
