@@ -2,7 +2,7 @@
 
 - [Getting started](#Getting-started)
 - [Crow example](#Crow-example)
-- [More info? Video on organizing your data](#More-info?-Video-on-organizing-your-data)
+- [More info? Video on organizing your data](#More-info-Video-on-organizing-your-data)
 - [Next steps](#Next-steps)
 
 ## Getting started
