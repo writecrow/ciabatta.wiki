@@ -1,4 +1,4 @@
-[Home](https://github.com/writecrow/ciabatta/wiki) > [Adding Headers and Filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > **Deidentifying your data** 
+[Home](https://github.com/writecrow/ciabatta/wiki) > [Adding headers and filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames) > **Deidentifying your data** 
 
 
 
