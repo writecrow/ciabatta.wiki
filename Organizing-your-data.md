@@ -2,7 +2,7 @@
 
 - [Getting started](#Getting-started)
 - [Crow example](#Crow-example)
-- [More info? Video on organizing your data](#More-info-Video-on-organizing-your-data)
+- [Video on organizing your data](#More-info-Video-on-organizing-your-data)
 - [Next steps](#Next-steps)
 
 ## Getting started
@@ -41,7 +41,7 @@ where
 
 Each of these folders will contain multiple assignments in their original format (e.g., Word, PDF). We show five Word files for the LND1 folder here.
 
-## More info? Video on organizing your data
+## Video on organizing your data
 
 Here’s a demonstration video on why and how to organize your data for a corpus.
 
