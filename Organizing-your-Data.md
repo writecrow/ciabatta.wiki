@@ -39,6 +39,8 @@ where
         * **PRDF** is a combination code for Portfolio Reflection (PR) and final draft (DF)
     * **102** is course number
 
+Each of these folders will contain multiple assignments in their original format (e.g., word, PDF). 
+
 ## More info? Video on organizing your data
 
 Here’s a demonstration video on why and how to organize your data for a corpus.
