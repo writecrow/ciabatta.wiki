@@ -5,7 +5,7 @@
 - [Preparing files to be deidentified](#preparing-files-to-be-processed)
 - [Deidentifying a file](#processing-a-file)
 - [Saving a file](#saving-the-file)
-- [More help? Video demonstration of how to use the Deidentification tool](#more-help-video-demonstration-of-how-to-use-the-deidentification-tool)
+- [Video demonstration](#Video-demonstration)
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
@@ -29,7 +29,7 @@ To use the tool, choose the file that you want to deidentify. The tool will high
 ## Saving the file
 Once you have deidentified the file, click on "Download file" and navigate to where you would like to save the file. Note that the file now has the extension "_deidentified" added to your original filename. 
 
-## More help? Video demonstration of how to use the Deidentification tool.
+## Video demonstration
 
 Here is a [video demonstration](https://www.youtube.com/watch?v=L2_b8xyMnU0&list=PLLPOSU8uTvlvIq2w8JOoSL1VD71OEIuJk&index=6&t=13s) of how to use the Deidentification tool. 
 
