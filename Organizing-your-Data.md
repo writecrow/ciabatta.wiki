@@ -39,7 +39,7 @@ where
         * **PRDF** is a combination code for Portfolio Reflection (PR) and final draft (DF)
     * **102** is course number
 
-Each of these folders will contain multiple assignments in their original format (e.g., word, PDF). 
+Each of these folders will contain multiple assignments in their original format (e.g., Word, PDF). We show five Word files for the LND1 folder here.
 
 ## More info? Video on organizing your data
 
