@@ -4,9 +4,9 @@
 - [Before you run this script](#Before-you-run-this-script)
 - [Getting started](#getting-started)
 - [Downloading the script and the files](#downloading-the-script-and-the-files)
-- [Running the script on Mac](#running-the-script-on-Mac)
+- [Running the script on Mac](#Running-the-script-on-Mac)
   * [Video demonstration for Mac](#Video-demonstration-for-Mac)
-- [Running the script on PC](#running-the-script-on-PC)
+- [Running the script on PC](#Running-the-script-on-PC)
   * [Video demonstration for PC](#Video-demonstration-for-PC)
 - [Next steps](#Next-steps)
 
