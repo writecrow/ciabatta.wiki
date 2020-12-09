@@ -24,7 +24,7 @@ The data in Crow is collected on a semester basis from different classes, taught
 
 Note that within the semester level, we have a folder with original students’ files in either PDF or Word format that we collect from instructors. 
 
-To see a more concrete example of the folder structure, here’s an example from the ciabatta demo data that we have provided:
+To see a more concrete example of the folder structure, here’s an example from the [CIABATTA demo data](https://github.com/writecrow/ciabatta/tree/master/cleaning_encoding_standardization/original) that we have provided:
  
 <img src="https://github.com/writecrow/ciabatta/blob/master/images/Organize-your-data-example.png" width="580" height="300">
 
