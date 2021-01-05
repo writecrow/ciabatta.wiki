@@ -23,7 +23,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 - Preparing metadata
 - Adding headers and changing filenames
   * [Overview](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
-  * [Running the script](https://github.com/writecrow/ciabatta/wiki/Running-the-Script)
+  * [Running the script](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames-script)
 - [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
  
 
