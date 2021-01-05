@@ -1,3 +1,7 @@
+
+## Contents
+- [Required installations](#Required-installations)
+
 ## Required installations
 
 Before you try to run this script, make sure you have the following installed:
