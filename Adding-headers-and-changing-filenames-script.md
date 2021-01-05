@@ -1,6 +1,9 @@
 
 ## Contents
 - [Required installations](#Required-installations)
+- [Downloading the script and the files](#Downloading-the-script-and-the-files)
+- [Running the script on Mac](#Running-the-script-on-Mac)
+- [Running the script on Windows](#Running-the-script-on-Windows)
 
 ## Required installations
 
