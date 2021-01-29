@@ -14,7 +14,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 - Why build a corpus? Key considerations before you start
 - CIABATTA overview
-- IRB considerations
+- [Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/Ethical-issues-in-corpus-building)
 - Checking consent and collecting data
 - [Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
 - Converting your data to .txt, encoding to utf-8, and standardizing characters
