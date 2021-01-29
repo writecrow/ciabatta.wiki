@@ -34,7 +34,7 @@ Permission from participants is a key part of ethical writing research. Many ins
 
 **Opt-in:** Participants must actively agree their writing can be used, by completing a consent form or online agreement. In most cases, opt-in approaches include direct recruitment of participants. 
 
-Both approaches require careful record keeping — recording who opts out, or storing consent forms or online agreements.
+Your approach to securing permission should take your research questions into consideration. Both approaches require careful record keeping — recording who opts out, or storing consent forms or online agreements.
 
 Opt-in approaches can reduce participation rates and are more labor-intensive since each participant must be contacted directly. Plan accordingly.
 
@@ -76,7 +76,7 @@ Crow researchers use surveys. But we get more data by working directly with each
 
 Sharing your corpus outside your institution is possible—but must be planned in advance. Your IRB application should make your plans clear. 
 
-Careful de-identification (removing or redacting names, emails, and other identifying information from writing) can expand opportunities for sharing your corpus. If you plan to de-identify the data by removing names, emails, and other identifying information, ensure you describe that process in your IRB application. For most IRBs, once data has been fully de-identified, it is no longer considered human subjects data, and can be more freely shared with others.
+[Careful de-identification](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data) (removing or redacting names, emails, and other identifying information from writing) can expand opportunities for sharing your corpus. If you plan to de-identify the data by removing names, emails, and other identifying information, ensure you describe that process in your IRB application. For most IRBs, once data has been fully de-identified, it is no longer considered human subjects data, and can be more freely shared with others.
 
 If you do share with others, take steps to ensure your corpus is not misused or misrepresented. Participants’ ability to control their own writing and have it shared as described in consent forms or agreements is incredibly important. 
 
