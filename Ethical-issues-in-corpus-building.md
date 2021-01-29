@@ -42,15 +42,15 @@ Opt-in approaches can reduce participation rates and are more labor-intensive si
 
 Most American universities have an Institutional Review Board (IRB) that supervises human subjects research, though teaching-intensive institutions may rely on others to perform this work. 
 
-Imagine your Institutional Review Board (IRB) or ethics board as partners who can help us be ethical researchers. Avoid thinking of them as enforcers of regulations.
+Imagine your Institutional Review Board (IRB) or ethics board as partners who can help us be ethical researchers. **Avoid thinking of them as enforcers of regulations.**
 
 IRB staffers are often eager to collaborate directly with researchers. If IRB analysts have walk-in hours or will meet with you to discuss your study, definitely take advantage of that opportunity. Discussing your questions can save lots of time filling out required forms and/or revising your answers. You should also read any tutorials, quick start guides, examples, or other documentation your IRB provides. 
 
 ### Build partnerships with writing program administrators.
 
-Work closely with your local writing program administrators (WPAs) or other stakeholders. Without their cooperation, getting access to student work will be a challenge. Indeed, university, college, or department policies may require that WPAs review research projects that turn to their students as participants. This is the case at several Crow institutions: for example, the University of Arizona Writing Program requires that all investigators submit their IRB-approved protocol, as well as a short narrative summary of their research, before gathering data from Writing Program classes.
+Work closely with your local writing program administrators (WPAs) or other stakeholders. Without their cooperation, getting access to student work will be a challenge. Indeed, university, college, or department policies may require that WPAs review research projects that turn to their students as participants. This is the case at several Crow institutions: for example, the [University of Arizona Writing Program](https://english.arizona.edu/foundations-writing) requires that all investigators submit their IRB-approved protocol, as well as a short narrative summary of their research, before gathering data from Writing Program classes.
 
-Again, think of WPAs as partners: if you collaborate with them, and offer to share findings or support their work, working with administrators can make gathering data much easier. 
+**Again, think of WPAs as partners:** if you collaborate with them, and offer to share findings or support their work, working with administrators can make gathering data much easier. 
 
 We suggest reaching out to program administrators early in the process and not only asking for their permission but their feedback about your research. Contact your WPAs early in the corpus building process, and keep them in the loop. Offer to share your findings and seek ways to give back to the writing program to recognize their help.
 
@@ -86,7 +86,7 @@ Your corpus data and research records need to be securely stored and carefully b
 
 Most institutions provide password protected drives on servers that are backed up frequently. This keeps data secure and also reduces the likelihood of losing data due to equipment failures or human error.
 
-As you make plans to process data, ensure those plans include data management. Get in the habit of being systematic about handling data, including research records such as opt-out requests or consent forms. Ensure any collaborators follow suit.
+As you make plans to process data, **ensure those plans include data management.** Get in the habit of being systematic about handling data, including research records such as opt-out requests or consent forms. Ensure any collaborators follow suit.
 
 ## Summary
 
