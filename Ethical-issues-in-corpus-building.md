@@ -1,14 +1,14 @@
-# Contents
+## Contents
 
 - Can this be automagically generated?
 
-# Getting started
+## Getting started
 
 Some corpora are built from publicly available data, such as writing posted on the web. Building corpora from public data usually does not require approval from an ethics board, though researchers should always consider the rights and welfare of the people whose writing or speech goes into a corpus.
 
 If you are building a corpus from data such as workplace writing or student work, you’ll need to get approval from your institution’s IRB or ethics board. Our experience suggests planning and cooperation can make this work much easier.
 
-# Seven steps
+## Seven steps
 
 The Crow team suggests seven best practices for ethical corpus building:
 
