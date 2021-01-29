@@ -1,6 +1,9 @@
 ## Contents
 
-- Can this be automagically generated?
+- [Getting started](#getting-started)
+- [](#)
+- [Video presentation](#video-presentation)
+- [Next steps](#next-steps)
 
 ## Getting started
 
