@@ -1,7 +1,8 @@
 ## Contents
 
 - [Getting started](#getting-started)
-- [](#)
+- [Seven steps](#seven-steps)
+- [Summary](#summary)
 - [Video presentation](#video-presentation)
 - [Next steps](#next-steps)
 
