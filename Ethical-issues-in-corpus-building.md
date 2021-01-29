@@ -34,7 +34,7 @@ Both approaches require careful record keeping — recording who opts out, or st
 
 Opt-in approaches can reduce participation rates and are more labor-intensive since each participant must be contacted directly. Plan accordingly.
 
-## Work closely with your IRB or ethics board.
+### Work closely with your IRB or ethics board.
 
 Most American universities have an Institutional Review Board (IRB) that supervises human subjects research, though teaching-intensive institutions may rely on others to perform this work. 
 
@@ -42,7 +42,7 @@ Imagine your Institutional Review Board (IRB) or ethics board as partners who ca
 
 IRB staffers are often eager to collaborate directly with researchers. If IRB analysts have walk-in hours or will meet with you to discuss your study, definitely take advantage of that opportunity. Discussing your questions can save lots of time filling out required forms and/or revising your answers. You should also read any tutorials, quick start guides, examples, or other documentation your IRB provides. 
 
-## Build partnerships with writing program administrators.
+### Build partnerships with writing program administrators.
 
 Work closely with your local writing program administrators (WPAs) or other stakeholders. Without their cooperation, getting access to student work will be a challenge. Indeed, university, college, or department policies may require that WPAs review research projects that turn to their students as participants. This is the case at several Crow institutions: for example, the University of Arizona Writing Program requires that all investigators submit their IRB-approved protocol, as well as a short narrative summary of their research, before gathering data from Writing Program classes.
 
@@ -50,7 +50,7 @@ Again, think of WPAs as partners: if you collaborate with them, and offer to sha
 
 We suggest reaching out to program administrators early in the process and not only asking for their permission but their feedback about your research. Contact your WPAs early in the corpus building process, and keep them in the loop. Offer to share your findings and seek ways to give back to the writing program to recognize their help.
 
-## Collaborate with and support instructors.
+### Collaborate with and support instructors.
 
 As with your IRB and local administrators, communicating with instructors, and seeing them as partners, is absolutely essential for successful corpus building. 
 
