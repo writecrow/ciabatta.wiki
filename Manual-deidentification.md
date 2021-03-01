@@ -31,7 +31,8 @@ Once you have deidentified the file, click on "Download file" and navigate to wh
 
 ## Video demonstration
 
-Here is a [video demonstration](https://www.youtube.com/watch?v=L2_b8xyMnU0&list=PLLPOSU8uTvlvIq2w8JOoSL1VD71OEIuJk&index=6&t=13s) of how to use the Deidentification tool. 
+[![click for video](https://img.youtube.com/vi/1ExSnU7TUIk/mqdefault.jpg)](https://www.youtube.com/watch?v=1ExSnU7TUIk)
+
 
 ## Known limitations
 
