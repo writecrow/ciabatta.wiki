@@ -85,6 +85,12 @@ Now your metadata folder should have a new folder called files_with_headers. Let
 
 `ls files_with_headers/**/**/**/**/*.txt | Measure-Object -Line`
 
+For a video demonstration, click below.
+
+[![click for video](https://img.youtube.com/vi/UKQFQrzmlII/mqdefault.jpg)](https://www.youtube.com/watch?v=UKQFQrzmlII)
+
+
+
 Return to [Home page](https://github.com/writecrow/ciabatta/wiki)
 
 
