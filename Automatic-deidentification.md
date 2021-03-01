@@ -65,7 +65,9 @@ where ciabatta_deid.py is the name of the script, and files_with_headers is the 
 `ls deidentified/**/**/**/**/**/*.txt | wc -l`
 
 ### Video demonstration for Mac
-Here is [a video demonstration](https://www.youtube.com/watch?v=mSH9NSCpWa4) of how to run the automatic deidentification on Mac. Hope this helps!
+
+[![click for video](https://img.youtube.com/vi/_jSAUwOtuo0/mqdefault.jpg)](https://www.youtube.com/watch?v=_jSAUwOtuo0)
+
 
 ## Running the script on PC (PowerShell ISE)
 
