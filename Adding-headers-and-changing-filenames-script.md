@@ -63,7 +63,7 @@ Now check how many files are in the new folder **files_with_headers**. To count 
 ### Video demonstration for Mac
 For a video demonstration, click below.
 
-[![click for video](https://img.youtube.com/vi/_jSAUwOtuo0/mqdefault.jpg)](https://www.youtube.com/watch?v=_jSAUwOtuo0)
+[![click for video](https://img.youtube.com/vi/-y_s7kcbDlY/mqdefault.jpg)](https://www.youtube.com/watch?v=-y_s7kcbDlY)
 
 
 ## Running the script on Windows
@@ -91,7 +91,7 @@ Now your metadata folder should have a new folder called files_with_headers. Let
 
 For a video demonstration, click below.
 
-[![click for video](https://img.youtube.com/vi/UKQFQrzmlII/mqdefault.jpg)](https://www.youtube.com/watch?v=UKQFQrzmlII)
+[![click for video](https://img.youtube.com/vi/cHbiKRijSc4/mqdefault.jpg)](https://www.youtube.com/watch?v=cHbiKRijSc4)
 
 
 
