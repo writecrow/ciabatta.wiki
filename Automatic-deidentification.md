@@ -95,7 +95,10 @@ Make sure all of your files have been processed correctly with this command:
 `ls deidentified\**\**\**\**\**\*.txt | Measure-Object -Line`
 
 ### Video demonstration for PC
-Here is a [video demonstration](https://www.youtube.com/watch?v=UEDgz-LnPKg) of how to run the automatic deidentification on PC. Hope this helps!
+
+[![click for video](https://img.youtube.com/vi/UKQFQrzmlII/mqdefault.jpg)](https://www.youtube.com/watch?v=UKQFQrzmlII)
+
+
 
 ## Next steps 
 
