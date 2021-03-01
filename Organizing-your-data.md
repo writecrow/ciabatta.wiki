@@ -43,7 +43,8 @@ Each of these folders will contain multiple assignments in their original format
 
 ## Video demonstration
 
-Here’s a demonstration video on why and how to organize your data for a corpus.
+[![click for video](https://img.youtube.com/vi/OTHNRt-jzJs/mqdefault.jpg)](https://www.youtube.com/watch?v=OTHNRt-jzJs)
+
 
 ## Next steps
 
