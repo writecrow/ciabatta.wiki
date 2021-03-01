@@ -58,6 +58,12 @@ Now check how many files are in the new folder **files_with_headers**. To count 
 
 `ls files_with_headers/**/**/**/**/*.txt | wc -l`
 
+
+For a video demonstration, click below.
+
+[![click for video](https://img.youtube.com/vi/_jSAUwOtuo0/mqdefault.jpg)](https://www.youtube.com/watch?v=_jSAUwOtuo0)
+
+
 ## Running the script on Windows
 
 Adding metadata to your files should come after your corpus files have been converted to .txt, encoded into UTF-8, and standardized to ascii characters (only for English). To do this, use the [Corpus text processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor). 
