@@ -22,8 +22,6 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
   * Manually converting your data
 - Preparing metadata
 - [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
-  * [Overview](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames-overview)
-  * [Running the script](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames-script)
 - [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
  
 
