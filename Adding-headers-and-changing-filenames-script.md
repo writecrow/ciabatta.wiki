@@ -3,7 +3,9 @@
 - [Required installations](#Required-installations)
 - [Downloading the script and the files](#Downloading-the-script-and-the-files)
 - [Running the script on Mac](#Running-the-script-on-Mac)
+  * [Video demonstration for Mac](#Video-demonstration-for-Mac)
 - [Running the script on Windows](#Running-the-script-on-Windows)
+  * [Video demonstration for PC](#Video-demonstration-for-PC)
 
 ## Required installations
 
@@ -58,7 +60,7 @@ Now check how many files are in the new folder **files_with_headers**. To count 
 
 `ls files_with_headers/**/**/**/**/*.txt | wc -l`
 
-
+### Video demonstration for Mac
 For a video demonstration, click below.
 
 [![click for video](https://img.youtube.com/vi/_jSAUwOtuo0/mqdefault.jpg)](https://www.youtube.com/watch?v=_jSAUwOtuo0)
@@ -84,6 +86,8 @@ where directory is the place where you saved your files, and master_file is the 
 Now your metadata folder should have a new folder called files_with_headers. Let’s first run the `ls` command to see if it is there and then visually inspect the folder to make sure that the files have new filenames and headers. Also, check how many files are in the new folder **files_with_headers**. To count the number of files, run the following command:
 
 `ls files_with_headers/**/**/**/**/*.txt | Measure-Object -Line`
+
+### Video demonstration for PC
 
 For a video demonstration, click below.
 
