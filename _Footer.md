@@ -1,1 +1,1 @@
-See a problem in this wiki? Report [an issue](https://github.com/writecrow/ciabatta/issues).
+See a problem in this wiki? Report [an issue](https://github.com/writecrow/ciabatta/issues). Don't know how? Click [here](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
