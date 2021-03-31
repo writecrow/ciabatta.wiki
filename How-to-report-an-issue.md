@@ -4,11 +4,11 @@ NOTE: In order for you to report an issue, you need a Github account.
 
 After you are signed in your Github account, click on **Issues**
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%202021-03-29%20at%209.14.38%20AM.png" width="300" height="100"/> 
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%202021-03-29%20at%209.14.38%20AM.png" width="315" height="100"/> 
 
 If there is no issue related to your case, open a **New Issue** ![](https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20New%20Issue%20Button.png). This should open an editor window where you can summarize your issue. 
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="696" height="360"/>
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="710" height="360"/>
 
 Remember to be very specific about your issue both in the title and in the comment. An example of the title can be “Link not working”, or “Script throws an error”. In the comment section, please provide specifics about the pages or scripts by either providing links to them or names of specific sections.
 
