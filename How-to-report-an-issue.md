@@ -4,7 +4,7 @@ NOTE: In order for you to report an issue, you need a Github account.
 
 After you are signed in your Github account, click on **Issues**
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%202021-03-29%20at%209.14.38%20AM.png" width="300" height="120"/> 
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%202021-03-29%20at%209.14.38%20AM.png" width="300" height="100"/> 
 
 If there is no issue related to your case, open a **New Issue** ![](https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20New%20Issue%20Button.png). This should open an editor window where you can summarize your issue. 
 
