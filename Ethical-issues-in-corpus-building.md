@@ -66,7 +66,7 @@ Make sure you’re ready to answer instructors’ questions about your research 
 
 Adding demographic information such as first language, or major can make your corpus more useful by allowing users to perform targeted searches. You can see this in the Crow interface.
 
-**screenshot**
+![Screenshot of Crow interface showing metadata at right](https://github.com/writecrow/ciabatta/blob/master/images/metadata-interface.png)
 
 Demographic data can be collected directly from participants (e.g. by using surveys) or can be obtained from institutional partners such as your registrar or offices of institutional research. While surveys offer the most control, they are also labor intensive, and participation can be low.
 
@@ -102,7 +102,7 @@ The relationships Crow has cultivated with our participants and other stakeholde
 
 ## Video presentation
 
-A video version of this content will soon be available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
+A [video version of this content](https://www.youtube.com/watch?v=liPY9gn1Pio&list=PLLPOSU8uTvlvIq2w8JOoSL1VD71OEIuJk) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
 
 ## Next steps
 
