@@ -1,4 +1,6 @@
-# Creating a new issue
+# Reporting an issue
+
+Thank you for visiting our wiki! We're sorry that you experienced an issue but we're very happy to help you resolve it. In order to help you, we need to know what the issue is, so please use these instructions below to report your issue. 
 
 NOTE: In order for you to report an issue, you need a Github account.
 
