@@ -1,6 +1,6 @@
 # Reporting an issue
 
-## How to report an issue
+## Get a GitHub account
 
 Thank you for visiting our wiki! We're sorry that you experienced an issue but we're very happy to help you resolve it. In order to help you, we need to know what the issue is, so please use these instructions below to report your issue. 
 
@@ -23,5 +23,8 @@ If there is no issue related to your case, open a **New Issue** ![](https://gith
 
 <img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="715" height="360"/>
 
-Remember to be very specific about your issue both in the title and in the comment. An example of the title can be “Link not working”, or “Script throws an error”. In the comment section, please provide specifics about the pages or scripts by either providing links to them or names of specific sections.
+
+## Be specific!
+
+Whether you added on to the already reported issue or opened a new issue, remember to be very specific about your issue both in the title and in the comment. An example of the title can be “Link not working”, or “Script throws an error”. In the comment section, please provide specifics about the pages or scripts by either providing links to them or names of specific sections.
 
