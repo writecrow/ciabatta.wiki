@@ -1,4 +1,11 @@
-# Reporting an issue
+## Contents
+
+- [Getting started](#Getting-started)
+- [Crow example](#Crow-example)
+- [Video demonstration](#Video-demonstration)
+- [Next steps](#Next-steps)
+
+
 
 ## Get a GitHub account
 
