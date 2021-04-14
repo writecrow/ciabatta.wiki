@@ -1,10 +1,9 @@
 ## Contents
 
-- [Getting started](#Getting-started)
-- [Crow example](#Crow-example)
-- [Video demonstration](#Video-demonstration)
-- [Next steps](#Next-steps)
-
+- [Get a GitHub account](#Get-a-GitHub-account)
+- [Similar reported issues](#Similar-reported-issues)
+- [New issue](#New-issue)
+- [Be specific](#Be-specific)
 
 
 ## Get a GitHub account
