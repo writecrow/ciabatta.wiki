@@ -25,7 +25,7 @@ When you're finished, click **Submit new** issue.
 
 ## New issue
 
-If there is no issue related to your case, open a **New Issue** ![](https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20New%20Issue%20Button.png). This should open an editor window (see a screenshot below) where you can summarize your issue. 
+If there is no issue related to your case, open a **New Issue** ![](https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20New%20Issue%20Button.png). This should open an editor window (see the screenshot below) where you can summarize your issue. 
 
 <img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="715" height="360"/>
 
