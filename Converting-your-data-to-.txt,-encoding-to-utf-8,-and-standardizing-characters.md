@@ -5,7 +5,7 @@
   * [Rich text formats](#Rich-text-formats)
   * [Plain text format](#Plain-text-format)
 - [Encoding to UTF8](#Encoding-to-UTF8)
-- [Standardize non-ASCII characters and remove non-English characters](#Standardize-non-ASCII-characters-and-remove-non-English-characters)
+- [Standardizing non-ASCII characters and remove non-English characters](#Standardizing-non-ASCII-characters-and-remove-non-English-characters)
 - [Advantages of our Corpus Text Processor](#Advantages-of-our-Corpus-Text-Processor)
 
 ## Overview
@@ -41,7 +41,7 @@ You can run a command to check the encoding of your files:
 
 On a Mac: `file -i folder_name/*.txt`
 
-## Standardize non-ASCII characters and remove non-English characters
+## Standardizing non-ASCII characters and remove non-English characters
 
 This step in the Corpus Text Processor standardizes the characters even further to ASCII by removing all non-English characters. ASCII (pronounced as ASS-kee) is an abbreviation from American Standard Code for Information Interchange, is a character encoding standard for the English language.
 
