@@ -1,9 +1,9 @@
 ## Contents
 
--[Overview](#Overview)
--[Converting files from their original format to txt](#Converting-files-from-their-original-format-to-txt)
-  *[Rich text formats](#Rich-text-formats)
-  *[Plain text format](#Plain-text-format)
+- [Overview](#Overview)
+- [Converting files from their original format to txt](#Converting-files-from-their-original-format-to-txt)
+  * [Rich text formats](#Rich-text-formats)
+  * [Plain text format](#Plain-text-format)
 - [Encoding to UTF8](#Encoding-to-UTF8)
 - [Standardize non-ASCII characters and remove non-English characters](#Standardize-non-ASCII-characters-and-remove-non-English-characters)
 - [Advantages of our Corpus Text Processor](#Advantages-of-our-Corpus-Text-Processor)
