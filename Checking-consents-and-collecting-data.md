@@ -11,6 +11,8 @@ After the IRB application is approved, the next step is to check the consents of
 First, in order to keep track of consents, creating a spreadsheet with consenting students’ names has been helpful for organizing the process. 
 The screenshot below shows an example of a spreadsheet that is similar to what we use. In this spreadsheet, each sheet includes consented students from a particular instructor that are included in our corpus. Note that this data is not real and only used here for demonstration purposes. 
 
+![](https://github.com/writecrow/ciabatta/blob/master/images/checking_consents.png)
+
 ## Collecting data
 
 Once you have collected all the information about consented participants and organized them in the spreadsheet, you can start collecting data. There are different ways to collect this data. 
