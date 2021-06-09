@@ -1,4 +1,5 @@
 ## Contents
+
 -[Overview](#Overview)
 -[Converting files from their original format to txt](#Converting-files-from-their-original-format-to-txt)
   *[Rich text formats](#Rich-text-formats)
@@ -38,7 +39,7 @@ The characters in text files can be encoded in a variety of ways. To ensure that
 
 You can run a command to check the encoding of your files:
 
-On a Mac: file -i folder_name/*.txt
+On a Mac: `file -i folder_name/*.txt`
 
 ## Standardize non-ASCII characters and remove non-English characters
 
