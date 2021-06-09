@@ -23,7 +23,7 @@ you typically need to complete the following steps:
 * Standardize: transforming all variations of the same character (e.g., quotation marks can be “, ", `` or «) to just one character (for the quotation marks example, everything is converted to "). 
 
 
-Converting files from their original format to txt
+## Converting files from their original format to txt
 
 * Rich text formats
 
