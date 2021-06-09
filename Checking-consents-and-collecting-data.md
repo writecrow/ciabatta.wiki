@@ -2,8 +2,8 @@
 
 - [Checking consents](#Checking-consents)
 - [Collecting data](#Collecting-data)
- * [Share access to LMS](#Share-access-to-LMS)
- * [Submit to a secure drive](#Submit-to-a-secure-drive)
+  * [Share access to LMS](#Share-access-to-LMS)
+  * [Submit to a secure drive](#Submit-to-a-secure-drive)
 
 ## Checking consents 
 	
