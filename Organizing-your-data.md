@@ -1,4 +1,3 @@
-![](https://github.com/writecrow/ciabatta/blob/master/images/Organize-your-data-example.png)
 
 ## Contents
 
