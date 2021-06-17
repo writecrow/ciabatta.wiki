@@ -7,7 +7,7 @@
 
 ## Checking consents 
 	
-After the IRB application is approved, the next step is to check the consents of your research participants. Having a system to check who has consented is important for ensuring ethical data collection. 
+After your IRB application is approved, the next step is to check the consents of your research participants. Having a system to check who has consented is important for ensuring ethical data collection. 
 First, in order to keep track of consents, creating a spreadsheet with consenting students’ names has been helpful for organizing the process. 
 The screenshot below shows an example of a spreadsheet that is similar to what we use. In this spreadsheet, each sheet includes consented students from a particular instructor that are included in our corpus. Note that this data is not real and only used here for demonstration purposes. 
 
