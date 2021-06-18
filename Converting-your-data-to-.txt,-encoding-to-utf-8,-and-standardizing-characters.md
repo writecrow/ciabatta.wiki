@@ -12,13 +12,13 @@
 
 If you want to use your offline corpus with any of the following:
 
-* concordancing software (e.g., AntConc, Sketch Engine, WordSmith, LancsBox)
-* programming languages (e.g., R, Python)
+* Concordancing software (e.g., AntConc, Sketch Engine, WordSmith, LancsBox)
+* Programming languages (e.g., R, Python)
 * PoS taggers and dependency parsers 
 
 you typically need to complete the following steps:
 
-* Convert files: from formatted text (e.g., MS Word documents) to plain text
+* Convert: from formatted text (e.g., MS Word documents) to plain text
 * Encode: from different types of encoding (e.g., Windows-1251 or Cyrillic encoding) to the broadly used UTF-8 encoding
 * Standardize: transforming all variations of the same character (e.g., quotation marks can be “, ", `` or «) to just one character (for the quotation marks example, everything is converted to "). 
 
@@ -27,7 +27,7 @@ you typically need to complete the following steps:
 
 If you collect data from participants (e.g., student texts), they typically come in MS Word or PDF formats. MS Word and PDFs are **rich text formats**, meaning that they contain information about fonts, color, etc. They could also contain images and hypertext links. 
 
-In contrast to the rich format files, there are files that are in plain text format (e.g., .txt, .csv, HTML, XML, etc.). The ** plain text formats** are independent from programs that require special encoding, which makes them more machine readable. Thus, files in rich text formats (i.e., which contains formatting) need to be converted to plain text format. 
+In contrast to the rich format files, there are files that are in plain text format (e.g., .txt, .csv, HTML, XML, etc.). The **plain text formats** are independent from programs that require special encoding, which makes them more machine readable. Thus, files in rich text formats (i.e., which contains formatting) need to be converted to plain text format. 
 
 ## Encoding to UTF8 
 
