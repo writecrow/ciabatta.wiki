@@ -10,6 +10,7 @@
 - [Processing a folder of files](#processing-a-folder-of-files)
 - [Reviewing the results](#reviewing-the-results)
 - [More help? Video demonstration of how to use the Corpus Text Processor](#more-help-video-demonstration-of-how-to-use-the-corpus-text-processor)
+- [Advantages of our Corpus Text Processor](#Advantages-of-our-Corpus-Text-Processor)
 - [Known limitations](#known-limitations)
 ***
 ## Getting started
@@ -72,6 +73,15 @@ Once the files have been processed (after each processing step), inspect documen
 ## More help? Video demonstration of how to use the Corpus Text Processor
 
 Here is a [video demonstration](https://drive.google.com/file/d/1xMiHrJzF1L5kjS3wVGVIF8OmlQQ5iI4q/view) of how to use the Corpus Text Processor. Hope this helps!
+
+## Advantages of our Corpus Text Processor
+
+* All three steps are in one package. Other programs are available that do one of these steps but the Corpus Text Processor allows you to do all three steps with one program. 
+* Like some (but not all) other programs, the Corpus Text Processor attempts to alleviate some of the problems with converting PDFs by first converting the PDFs to Word. 
+* We have also added logic to remove extra line breaks in cases where we are able to reliably remove them.
+* The corpus text processor recreates the folder structure (and copies into a new location).
+* Our team is actively using our tool, meaning that we are updating it as we encounter issues with our own corpus building.
+
 
 ## Known limitations
 - Text-as-image PDFs are not currently supported for conversion to plaintext. We are in alpha development for a script that uses the Textract OCR library for converting text-as-image PDFs. You are free to use that project, as-is, at https://github.com/writecrow/ocr2text
