@@ -6,7 +6,6 @@
   * [Plain text format](#Plain-text-format)
 - [Encoding to UTF8](#Encoding-to-UTF8)
 - [Standardizing non-ASCII characters and remove non-English characters](#Standardizing-non-ASCII-characters-and-remove-non-English-characters)
-- [Advantages of our Corpus Text Processor](#Advantages-of-our-Corpus-Text-Processor)
 
 ## Overview
 
