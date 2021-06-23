@@ -39,19 +39,12 @@ On a Mac: `file -i folder_name/*.txt`
 
 ## Standardizing non-ASCII characters and remove non-English characters
 
-This step in the Corpus Text Processor standardizes the characters even further to ASCII by removing all non-English characters. ASCII (pronounced as ASS-kee) is an abbreviation from American Standard Code for Information Interchange, is a character encoding standard for the English language.
+This step in standardizes the characters even further to ASCII by removing all non-English characters. ASCII (pronounced as ASS-kee) is an abbreviation from American Standard Code for Information Interchange, is a character encoding standard for the English language.
 
-If your corpus is in a language other than English, you should not use this step of the Corpus Text Processor. Even if the language of your corpus uses the Roman alphabet but, let’s say, it has additional characters such as diacritics (e.g., áàãäâåāăąǎȃȧ), this step in the Corpus Text Processor will flatten/remove all the diacritics (e.g., a).
+If your corpus is in a language other than English, you should not use this step. Even if the language of your corpus uses the Roman alphabet but, let’s say, it has additional characters such as diacritics (e.g., áàãäâåāăąǎȃȧ), this step will flatten/remove all the diacritics (e.g., a).
 
-In addition to removing non-English characters, this step of the Corpus Text Processor also standardizes non-ASCII characters. For example, word processors often insert their only special versions for a few of the standard characters such as ' and ". These characters referred to as smart quotes (e.g., \u2018 and \u2019) should be replaced with ASCII versions of these characters. 
+In addition to removing non-English characters, at this step you also want to standardize non-ASCII characters. For example, word processors often insert their only special versions for a few of the standard characters such as ' and ". These characters referred to as smart quotes (e.g., \u2018 and \u2019) should be replaced with ASCII versions of these characters. 
 
-## Advantages of our Corpus Text Processor
-
-* All three steps are in one package. Other programs are available that do one of these steps but the Corpus Text Processor allows you to do all three steps with one program. 
-* Like some (but not all) other programs, the Corpus Text Processor attempts to alleviate some of the problems with converting PDFs by first converting the PDFs to Word. 
-* We have also added logic to remove extra line breaks in cases where we are able to reliably remove them.
-* The corpus text processor recreates the folder structure (and copies into a new location).
-* Our team is actively using our tool, meaning that we are updating it as we encounter issues with our own corpus building.
 
 
 
