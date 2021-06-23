@@ -32,7 +32,7 @@ In order to reduce instructors’ burden, they can share access to their learnin
 ### Submit to a secure drive
 Sometimes instructors or other collaborators might not want to share access to participant data/their LMS, or prefer to be more actively engaged in the process of data collection. In this case, you can invite them to submit the consented participants’ texts to a secure drive. We use Box for this purpose because it is approved by our IRB. You should check with your local IRB to make sure where they prefer you store identifiable student data.  
 
-#### Video demonstration
+### Video demonstration
 
 For a video demonstration, click below.
 
