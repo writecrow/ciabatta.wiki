@@ -36,4 +36,5 @@ Sometimes instructors or other collaborators might not want to share access to p
 
 For a video demonstration, click below.
 
+A [video version of this content](https://www.youtube.com/watch?v=bVicRUyAy-s) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
 
