@@ -30,7 +30,7 @@ Your annotations can be as generic or specific as you wish them to be. For examp
 
 If the original files contain non-Roman characters, they will appear as (??) in .txt files when automatically converted, since these will be non-ASCII characters. You can replace them with the language provided, e.g., \<Chinese> or \<Arabic>. If the entire text has been translated into another language than the primary language used in your corpus, you may want to indicate this as well,  e.g. \<Chinese translation of entire text>. 
 
-## Next step
+## Next steps
 After manually converting your texts, you should save it with a filename using the filenaming convention that you have established for your corpus. For more information on creating filenames, please see [adding headers and changing file names wiki](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames).
 
 
