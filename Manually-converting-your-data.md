@@ -9,7 +9,7 @@
 - [Video demonstration](#Video-demonstration)
 
 ## Overview
-If your data has links to websites, images, or other multimedia that you want to retain references to, you may need to manually convert it into .txt format. While our Corpus Text Processor and other similar programs will automatically convert files to txt., it will not retain references to images or other multimedia. Manually converting will allow you to provide manual annotations of this multimedia in the text (e.g., replacing an image with a tag <picture>). In addition, some file types save text as images (as opposed to those having [OCR capability](https://en.wikipedia.org/wiki/Optical_character_recognition)) and thus automatic conversion will not allow you to retain text either. 
+If your data has links to websites, images, or other multimedia that you want to retain references to, you may need to manually convert it into .txt format. While our Corpus Text Processor and other similar programs will automatically convert files to txt., it will not retain references to images or other multimedia. Manually converting will allow you to provide manual annotations of this multimedia in the text (e.g., replacing an image with a tag \<picture>). In addition, some file types save text as images (as opposed to those having [OCR capability](https://en.wikipedia.org/wiki/Optical_character_recognition)) and thus automatic conversion will not allow you to retain text either. 
 
 ## Manually converting 
 ### Opening and setting up converting applications/tools
