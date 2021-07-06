@@ -23,7 +23,6 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 - [Preparing metadata](https://github.com/writecrow/ciabatta/wiki/Metadata-processing)
   * Gathering and preparing metadata
   * Metadata processing script
-
 - [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
 - [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
 - [How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
