@@ -20,7 +20,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 - [Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
   * Automatic processing with our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
   * [Manually converting your data](https://github.com/writecrow/ciabatta/wiki/Manually-converting-your-data)
-- Preparing metadata
+- [Preparing metadata](https://github.com/writecrow/ciabatta/wiki/Metadata-processing)
 - [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
 - [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
 - [How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
