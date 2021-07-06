@@ -45,7 +45,7 @@ If your corpus is in a language other than English, you should not use this step
 
 In addition to removing non-English characters, at this step you also want to standardize non-ASCII characters. For example, word processors often insert their only special versions for a few of the standard characters such as ' and ". These characters referred to as smart quotes (e.g., \u2018 and \u2019) should be replaced with ASCII versions of these characters. 
 
-For all these steps we have developed a tool called Corpus Text Processor that you can download for free. More information about the tool can be found on the [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor) page.
+For all these steps (i.e. conversion to .txt, encoding to UTF-8 and standardization) we have developed a tool called Corpus Text Processor that you can download for free. More information about the tool can be found on the [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor) page.
 
 
 
