@@ -26,7 +26,7 @@ you typically need to complete the following steps:
 
 If you collect data from participants (e.g., student texts), they typically come in MS Word or PDF formats. MS Word and PDFs are **rich text formats**, meaning that they contain information about fonts, color, etc. They could also contain images and hypertext links. 
 
-In contrast to the rich format files, there are files that are in plain text format (e.g., .txt, .csv, HTML, XML, etc.). The **plain text formats** are independent from programs that require special encoding, which makes them more machine readable. Thus, files in rich text formats (i.e., which contains formatting) need to be converted to plain text format. The plain text format we use is .txt because the .txt files are generally smaller in size and do not require additional markup like HTML and XML. 
+In contrast to the rich format files, there are files that are in plain text format (e.g., .txt, .csv, HTML, XML, etc.). The **plain text formats** are independent from programs that require special encoding, which makes them more machine readable. Thus, files in rich text formats (i.e., which contains formatting) need to be converted to plain text format. The plain text format we use is .txt because the .txt files are generally smaller in size and do not require additional markup like HTML and XML files. 
 
 ## Encoding to UTF8 
 
