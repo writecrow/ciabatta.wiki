@@ -17,9 +17,9 @@ If you want to use your offline corpus with any of the following:
 
 you typically need to complete the following steps:
 
-* Convert: from formatted text (e.g., MS Word documents) to plain text
-* Encode: from different types of encoding (e.g., Windows-1251 or Cyrillic encoding) to the broadly used UTF-8 encoding
-* Standardize: transforming all variations of the same character (e.g., quotation marks can be “, ", `` or «) to just one character (for the quotation marks example, everything is converted to "). 
+* **Convert:** from formatted text (e.g., MS Word documents) to plain text
+* **Encode:** from different types of encoding (e.g., Windows-1251 or Cyrillic encoding) to the broadly used UTF-8 encoding
+* **Standardize:** transforming all variations of the same character (e.g., quotation marks can be “, ", `` or «) to just one character (for the quotation marks example, everything is converted to "). 
 
 
 ## Converting files from their original format to txt
