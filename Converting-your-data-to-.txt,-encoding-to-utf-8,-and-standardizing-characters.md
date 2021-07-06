@@ -21,7 +21,6 @@ you typically need to complete the following steps:
 * **Encode:** from different types of encoding (e.g., Windows-1251 or Cyrillic encoding) to the broadly used UTF-8 encoding
 * **Standardize:** transforming all variations of the same character (e.g., quotation marks can be “, ", `` or «) to just one character (for the quotation marks example, everything is converted to "). 
 
-
 ## Converting files from their original format to txt
 
 If you collect data from participants (e.g., student texts), they typically come in MS Word or PDF formats. MS Word and PDFs are **rich text formats**, meaning that they contain information about fonts, color, etc. They could also contain images and hypertext links. 
@@ -40,11 +39,13 @@ On Windows: `file folder_name/*.txt`
 
 ## Standardizing non-ASCII characters and remove non-English characters
 
-This step in standardizes the characters even further to ASCII by removing all non-English characters. ASCII (pronounced as ASS-kee) is an abbreviation from American Standard Code for Information Interchange, is a character encoding standard for the English language.
+This step standardizes the characters even further to ASCII by removing all non-English characters. ASCII (pronounced as ASS-kee) is an abbreviation from American Standard Code for Information Interchange, is a character encoding standard for the English language.
 
 If your corpus is in a language other than English, you should not use this step. Even if the language of your corpus uses the Roman alphabet but, let’s say, it has additional characters such as diacritics (e.g., áàãäâåāăąǎȃȧ), this step will flatten/remove all the diacritics (e.g., a).
 
 In addition to removing non-English characters, at this step you also want to standardize non-ASCII characters. For example, word processors often insert their only special versions for a few of the standard characters such as ' and ". These characters referred to as smart quotes (e.g., \u2018 and \u2019) should be replaced with ASCII versions of these characters. 
+
+For all these steps we have developed a tool called Corpus Text Processor that you can download for free. More information about the tool can be found on the [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor) page.
 
 
 
