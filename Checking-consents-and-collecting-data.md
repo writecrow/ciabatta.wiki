@@ -34,4 +34,4 @@ Sometimes instructors or other collaborators might not want to share access to p
 
 ### Video demonstration
 
-A [video version of this content](https://www.youtube.com/watch?v=bVicRUyAy-s) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
+[![click for video](https://img.youtube.com/vi/OTHNRt-jzJs/mqdefault.jpg)](https://www.youtube.com/watch?v=bVicRUyAy-s)
