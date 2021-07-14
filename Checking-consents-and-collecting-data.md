@@ -34,4 +34,4 @@ Sometimes instructors or other collaborators might not want to share access to p
 
 ### Video demonstration
 
-[![click for video](https://img.youtube.com/vi/OTHNRt-jzJs/mqdefault.jpg)](https://www.youtube.com/watch?v=bVicRUyAy-s)
+[![click for video](https://github.com/writecrow/ciabatta/blob/95a5615218821caf27f994b5b43240dbd40d29d5/images/checkingconsentsandcollectingdata.jpg)](https://www.youtube.com/watch?v=bVicRUyAy-s)
