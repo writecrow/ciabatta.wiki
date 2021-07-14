@@ -44,7 +44,7 @@ Each of these folders will contain multiple assignments in their original format
 
 ## Video demonstration
 
-[![click for video](https://img.youtube.com/vi/OTHNRt-jzJs/mqdefault.jpg)](https://www.youtube.com/watch?v=OTHNRt-jzJs)
+[![click for video](https://img.youtube.com/vi/OTHNRt-jzJs/mqdefault.jpg)](https://www.youtube.com/watch?v=bVicRUyAy-s)
 
 
 ## Next steps
