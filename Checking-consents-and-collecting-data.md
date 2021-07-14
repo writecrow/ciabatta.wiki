@@ -35,4 +35,4 @@ Sometimes instructors or other collaborators might not want to share access to p
 ### Video demonstration
 
 [![click for video](https://img.youtube.com/vi/bVicRUyAy-s/mqdefault.jpg)](https://www.youtube.com/watch?v=bVicRUyAy-s)
-[![click for video]()](https://www.youtube.com/watch?v=bVicRUyAy-s)
+
