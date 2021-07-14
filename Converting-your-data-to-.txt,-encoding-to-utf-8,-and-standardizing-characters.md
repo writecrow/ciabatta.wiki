@@ -36,8 +36,6 @@ You can run a command to check the encoding of your files:
 
 On a Mac: `file -i folder_name/*.txt`
 
-On Windows: `file folder_name/*.txt`
-
 ## Standardizing non-ASCII characters and remove non-English characters
 
 This step standardizes the characters even further to ASCII by removing all non-English characters. ASCII (pronounced as ASS-kee) is an abbreviation from American Standard Code for Information Interchange, is a character encoding standard for the English language.
