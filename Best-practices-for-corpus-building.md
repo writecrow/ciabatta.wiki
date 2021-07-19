@@ -207,9 +207,9 @@ Egbert, Jesse, Larsson, Tove, & Biber, Doug. (2020). Doing linguistics with a co
 
 ### Tools 
 
-Lawrence Anthony’s tools: https://www.laurenceanthony.net/software.html 
-How to use AntConc playlist: https://youtube.com/playlist?list=PLiRIDpYmiC0Ta0-Hdvc1D7hG6dmiS_TZj 
-WordSmith: https://lexically.net/wordsmith/
+[Lawrence Anthony’s tools](https://www.laurenceanthony.net/software.html)
+[How to use AntConc playlist](https://youtube.com/playlist?list=PLiRIDpYmiC0Ta0-Hdvc1D7hG6dmiS_TZj)
+[WordSmith](https://lexically.net/wordsmith/)
 
 
 
