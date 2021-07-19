@@ -41,6 +41,8 @@ To run the script, we have provided a folder with test files. The following docu
 
 YAML (Yet Another Markup Language or YAML Ain’t Markup Language) is often used in conjunction with programming languages like Python to write configuration files. In our example, the Yaml file indicates that we use spreadsheets (file_1 and file_2), and that both of these spreadsheets have a column named “Name” that will be used as an anchor to combine the spreadsheets. Note that if your column name in your data is different, then you would need to change that in the Yaml file accordingly. Also, the Yaml file indicates that the first file (file_1) contains tabs, which in our case are instructor codes, while the second file (file_2) does not contain tabs.
 
+![](https://github.com/writecrow/ciabatta/blob/master/images/yaml_file_screenshot.png)
+
 ## Running the script
 
 In your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
