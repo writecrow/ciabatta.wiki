@@ -43,7 +43,7 @@ YAML (Yet Another Markup Language or YAML Ain’t Markup Language) is often used
 
 ![](https://github.com/writecrow/ciabatta/blob/master/images/yaml_file_screenshot.png)
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/yaml_file_screenshot.png" width="300" height="400">
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/yaml_file_screenshot.png" width="350" height="400">
 
 ## Running the script
 
