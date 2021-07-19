@@ -41,117 +41,34 @@ A. Frequency lists - We’ll see how these can be done in three different ways
    b.  alphabetical order - Useful to see related words and build vocabulary 
    c.  word end order – Also useful for vocabulary activities 
 
-frequency order 
+**frequency order **
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_frequency_search_screenshot.png)
 
+**alphabetical order**
+![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_alphabet_search_screenshot.png)
 
-
-
-
-
-
-
-
-
-
-
-alphabetical order
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-word-end order 
-
-
-
-
-
-
-
-
-
-
-
-
+**word-end order**
+![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_endword_search_screenshot.png)
 
 
 B. KeyWords (KWICs – KeyWord(s) In Context)  Concordance tab in AntConc
  Looking at the placement of however
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_kwic_search_screenshot.png)
 
 Looking at a group of words → there are 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_wordgroup_search_screenshot.png)
 
 
 C. Wildcards to find word forms - An example from believe*  → believe; believed; believes
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_wildcard_search_screenshot.png)
 
 
 D.  n-grams or word groups/clusters 
 
-
+![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_ngram_search_screenshot.png)
 
 ## Do I need to build a corpus or can I use an existing one?
 
