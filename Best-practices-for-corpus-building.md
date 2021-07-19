@@ -7,8 +7,8 @@
 - [How big does my corpus need to be?](#How-big-does-my-corpus-need-to-be)
 - [If I decide to build a corpus, where do I start?](#If-I-decide-to-build-a-corpus-where-do-I-start)
 - [Additional resources](#Additional-resources)
-- [Readings](#Readings)
-- [Tools](#Tools)
+  * [Readings](#Readings)
+  * [Tools](#Tools)
 
 ## What is a corpus? 
 A corpus is a principled/purposeful collection of texts (e.g., news language, academic research articles, conversations) that’re stored electronically.  But this isn’t just a random collection, it’s shaped to represent the type of language you want to explore. That way a corpus can be used to answer questions about language. To put it very simply, a corpus is a collection of language that is used to describe some aspect of language use or to answer a question about language use. For example, we can find out which verbs and tenses are most common when presenting an argument vs. telling a story, or does the use of adjectives vary across genders, or which transition words are most common in different genres. 
@@ -199,11 +199,14 @@ If you’re not sure where to start, you can watch our CIABATTA overview video. 
 
 
 ## Additional resources
-Readings
+
+### Readings
 
 Reppen, R. (2010). Building a corpus: What are the key considerations? In A. O’Keefe & M. McCarthy (Eds.), The Routledge handbook of corpus linguistics (pp. 31-37). London: Routledge.
 Egbert, Jesse, Larsson, Tove, & Biber, Doug. (2020). Doing linguistics with a corpus: Methodological considerations for the everyday user. Cambridge Elements in Corpus Linguistics. Cambridge: Cambridge University Press.
-Tools 
+
+### Tools 
+
 Lawrence Anthony’s tools: https://www.laurenceanthony.net/software.html 
 How to use AntConc playlist: https://youtube.com/playlist?list=PLiRIDpYmiC0Ta0-Hdvc1D7hG6dmiS_TZj 
 WordSmith: https://lexically.net/wordsmith/
