@@ -1,5 +1,3 @@
-Gathering and preparing metadata
-
 Often, you may have different spreadsheets with different data points (e.g., a separate spreadsheet for each course you are collecting data from or separate spreadsheets for instructors and students). The purpose of the script described here is to output a spreadsheet that combines data from two spreadsheets based on matching information from the spreadsheets. The matching information can be different depending on your context (e.g., student names or IDs, instructor names or IDs, course, etc.). 
 
 The use case we present here is based on combining information from two spreadsheets. The two spreadsheets contain different data points but they have one shared column “Name” that has students' names, which will be used as an anchor to combine the two spreadsheets. Having a column linking the two files is an essential element, and you want to have that as well for your own use case.
