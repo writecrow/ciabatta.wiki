@@ -15,6 +15,8 @@ While the spreadsheet from the Registrar’s office contains information about a
 
 ![](https://github.com/writecrow/ciabatta/blob/master/images/metadata_spreadsheet_with_consented_students.png)
 
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/metadata_spreadsheet_with_consented_students.png" width="600" height="300">
+
 
 Now that you have the necessary files and made necessary adjustments to the spreadsheets, you are ready to run the script. 
 
