@@ -46,9 +46,13 @@ YAML (Yet Another Markup Language or YAML Ain’t Markup Language) is often used
 ## Running the script
 
 In your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
-cd Desktop
-Navigate inside the metadata_prep folder where the script and the folder with test files are inside ciabatta:
-cd ciabatta/metadata_prep
+
+`cd Desktop`, then `cd ciabatta`.
+
+Now navigate inside the metadata_prep folder inside ciabatta where the script and the folder with test files:
+
+`cd metadata_prep`
+
 Use the following command to run the script:
 
 `python process_metadata_ciabatta.py --file1=test_files/consented_students.xlsx --file2=test_files/registrar_file.xlsx --yaml_file=test_files/metadata.yaml`
