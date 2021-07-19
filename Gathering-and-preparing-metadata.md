@@ -7,6 +7,7 @@ The use case we present here is based on combining information from two spreadsh
 Spreadsheet 1 (Registrar’s office data) 
 This spreadsheet may come in the form of survey data or  data from the Registrar’s or an assessment office. This spreadsheet includes information about all students from a given course such as birth country, college, major, student academic level, their proficiency test scores (e.g., TOEFL). 
 
+https://github.com/writecrow/ciabatta/blob/master/images/metadata_spreadsheet_with_all_students.png
 
 
 Spreadsheet 2 (Spreadsheet with only consented students)
