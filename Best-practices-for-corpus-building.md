@@ -175,10 +175,10 @@ D.  n-grams or word groups/clusters
 
 It’s always best to use an existing corpus if it represents the language you are interested in exploring. Here are some corpora that might be of use for you. 
 
-Michigan Corpus of Academic Spoken English (MICASE) https://quod.lib.umich.edu/cgi/c/corpus/corpus?c=micase;page=simple
-Michigan Corpus of Upper-Level Student Papers (MICUSP): https://elicorpora.info/
-Corpus of Contemporary American English: https://www.english-corpora.org/coca/ 
-British National Corpus (BNC): https://www.english-corpora.org/bnc/ 
+[Michigan Corpus of Academic Spoken English (MICASE)](https://quod.lib.umich.edu/cgi/c/corpus/corpus?c=micase;page=simple)
+[Michigan Corpus of Upper-Level Student Papers (MICUSP)](https://elicorpora.info/)
+[Corpus of Contemporary American English](https://www.english-corpora.org/coca/)
+[British National Corpus (BNC)](https://www.english-corpora.org/bnc/)
 
 
 ## How big does my corpus need to be?
