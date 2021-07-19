@@ -2,7 +2,7 @@
 
 - [Required installations](#Required-installations)
 - [Downloading the script and the files](#Downloading-the-script-and-the-files)
-- [What does the script do?](#What-does-the-script-do?)
+- [What does the script do?](#What-does-the-script-do)
 - [Required documents](#Required-documents)
 - [Yaml file](#Yaml-file)
 - [Running the script](#Running-the-script)
