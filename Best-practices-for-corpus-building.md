@@ -102,6 +102,7 @@ If you’re not sure where to start, you can watch our CIABATTA overview video. 
 ### Readings
 
 Reppen, R. (2010). Building a corpus: What are the key considerations? In A. O’Keefe & M. McCarthy (Eds.), The Routledge handbook of corpus linguistics (pp. 31-37). London: Routledge.
+
 Egbert, Jesse, Larsson, Tove, & Biber, Doug. (2020). Doing linguistics with a corpus: Methodological considerations for the everyday user. Cambridge Elements in Corpus Linguistics. Cambridge: Cambridge University Press.
 
 ### Tools 
