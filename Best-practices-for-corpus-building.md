@@ -83,6 +83,7 @@ It’s always best to use an existing corpus if it represents the language you a
 * [Michigan Corpus of Upper-Level Student Papers (MICUSP)](https://elicorpora.info/)
 * [Corpus of Contemporary American English](https://www.english-corpora.org/coca/)
 * [British National Corpus (BNC)](https://www.english-corpora.org/bnc/)
+* [Corpus and Repository of Writing (Crow)](https://crow.corporaproject.org/)
 
 
 ## How big does my corpus need to be?
