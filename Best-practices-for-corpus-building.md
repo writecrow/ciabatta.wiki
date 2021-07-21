@@ -46,7 +46,7 @@ A. Frequency lists - We’ll see how these can be done in three different ways
    b.  alphabetical order - Useful to see related words and build vocabulary 
    c.  word end order – Also useful for vocabulary activities 
 
-**frequency order **
+**frequency order**
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_frequency_search_screenshot.png)
 
 **alphabetical order**
