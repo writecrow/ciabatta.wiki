@@ -28,12 +28,16 @@ Note that for both of these ways of accessing corpora, or the types of corpora, 
 ## What kinds of searches can you do with a corpus? 
 
 There are many ways that we can search a corpus to find answers to research questions or to develop teaching materials. Here are four common types of corpus searches: 
+
 A. Frequency with different ways to sort this types of searches – To see most frequent   
      words 
 
 B. Keyword(s) in context (KWIC) –To see the company a word/words keep
+
 C. Wildcard searches – To see different forms of a word
+
 D. N-grams or clusters/groups of words – To see groups of words that go together
+
 
 First, we’ll look at three different types of frequency searches using the freeware tool Antconc. 
 
