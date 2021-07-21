@@ -4,5 +4,5 @@ When organizing, preparing, and processing metadata, you need to take into accou
 
 
 * [Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/Gathering-and-preparing-metadata)
-* [Metadata processing script](https://github.com/writecrow/ciabatta/wiki/Metadata-processing-script)
+* [Running metadata processing script](https://github.com/writecrow/ciabatta/wiki/Metadata-processing-script)
 
