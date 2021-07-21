@@ -90,6 +90,7 @@ Size depends on the types of questions you are trying to answer.
 A small corpus can be great for classroom research such as: 
 What words will students need to do in order to read the biology or engineering text?
 How are my students using transitions or time markers in their writing?
+
 A large corpus is essential if you want to capture all the variation across different aspects of language use such as:  
 What are the linguistic characteristics of travel blogs?
 What is the language of introductory Biology textbooks?
