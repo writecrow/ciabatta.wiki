@@ -81,7 +81,7 @@ It’s always best to use an existing corpus if it represents the language you a
 
 * [Michigan Corpus of Academic Spoken English (MICASE)](https://quod.lib.umich.edu/cgi/c/corpus/corpus?c=micase;page=simple)
 * [Michigan Corpus of Upper-Level Student Papers (MICUSP)](https://elicorpora.info/)
-* [Corpus of Contemporary American English](https://www.english-corpora.org/coca/)
+* [Corpus of Contemporary American English (COCA)](https://www.english-corpora.org/coca/)
 * [British National Corpus (BNC)](https://www.english-corpora.org/bnc/)
 * [Corpus and Repository of Writing (Crow)](https://crow.corporaproject.org/)
 
