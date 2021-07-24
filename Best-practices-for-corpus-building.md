@@ -21,7 +21,7 @@ off-line corpora that you use on your computer and interact with corpus software
 
 And there are two types of corpora: 
 General corpora that represent a general aspect of language use (e.g., COCA)
-Specific corpora that represent a particular slice of language use (e.g., Crow)
+Specific corpora that represent a particular slice of language use (e.g., Crow).
 
 Note that for both of these ways of accessing corpora, or the types of corpora, they can include both spoken and written language or only one mode of language.
 
