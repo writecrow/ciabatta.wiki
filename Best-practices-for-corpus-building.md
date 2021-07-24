@@ -15,13 +15,13 @@ A corpus is a principled/purposeful collection of texts (e.g., news language, ac
 
 ## What kinds of corpora are there?
 There are two main ways to access corpora: 
-online/web-based interfaces (Crow; MICUSP; COCA) where the corpus is 
+- online/web-based interfaces (Crow; MICUSP; COCA) where the corpus is 
       online and is explored by tools from the website and
-off-line corpora that you use on your computer and interact with corpus software to explore. 
+- off-line corpora that you use on your computer and interact with corpus software to explore 
 
 And there are two types of corpora: 
-General corpora that represent a general aspect of language use (e.g., COCA)
-Specific corpora that represent a particular slice of language use (e.g., Crow).
+- General corpora that represent a general aspect of language use (e.g., COCA)
+- Specific corpora that represent a particular slice of language use (e.g., Crow)
 
 Note that for both of these ways of accessing corpora, or the types of corpora, they can include both spoken and written language or only one mode of language.
 
