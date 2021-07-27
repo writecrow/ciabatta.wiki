@@ -29,6 +29,9 @@ There are two ways (a and b below) you can download the script and test files.
 git clone https://github.com/writecrow/ciabatta.git
 This will download the git directory with the script and the files on your computer.
 
+Note: Your Mac might not have Git pre-installed. To get Git, copy and paste the following code in your command line (to first install Homebrew): `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. Then in your terminal type `brew install git`. To verify if the installation was successful, check your git version with `git --version`.
+
+
 ## What does the script do?
 The purpose of the script is to combine two spreadsheets with metadata to be used at a later step for adding headers and changing filenames. The script outputs a new spreadsheet with the data combined from the two existing spreadsheets. Your context for combining spreadsheets with metadata might be different but it is not uncommon to have one spreadsheet, for example, with only consented participants  and the other with all the students from a given course. To help you adapt the script to your context, we incorporated a yaml file that can be altered to fit your specific needs.
 
