@@ -108,7 +108,7 @@ A large corpus is essential if you want to capture all the variation across diff
 ## If I decide to build a corpus, where do I start?
 
 We’ve created a toolkit to help with corpus building, called CIABATTA.  CIABATTA stands for "Corpus In A Box: Automated Tools, Tutorials, & Advising." It is a distillation of the accumulated knowledge of the Crow team, corpus researchers and software developers who maintain the Corpus & Repository of Writing. CIABATTA provides templates for corpus building -- examples, design patterns, best practices, and step-by-step processes -- that provide a starting point for developing new corpora. The guides and guidelines included here can be used as-is, or can be extended to fit the particular needs of a given corpus.
-If you’re not sure where to start, you can watch our CIABATTA overview video. Or you can jump to any of the links below to find out more about the steps in the corpus building process.
+If you’re not sure where to start, you can watch our CIABATTA overview video.
 
 
 
