@@ -50,21 +50,21 @@ First, we’ll look at three different types of frequency searches using the fre
 
    c.  word end order – Also useful for vocabulary activities 
 
-**frequency order**
+**Frequency order**
+
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_frequency_search_screenshot.png)
 
-**frequency order**
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/AntConc_frequency_search_screenshot.png" style="border: 5px solid black" />
+**Alphabetical order**
 
-**alphabetical order**
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_alphabet_search_screenshot.png)
 
-**word-end order**
+**Word-end order**
+
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_endword_search_screenshot.png)
 
 
-B. KeyWords (KWICs – KeyWord(s) In Context)  Concordance tab in AntConc
+2. KeyWords (KWICs – KeyWord(s) In Context)  Concordance tab in AntConc
  Looking at the placement of however
 
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_kwic_search_screenshot.png)
@@ -74,12 +74,12 @@ Looking at a group of words → there are
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_wordgroup_search_screenshot.png)
 
 
-C. Wildcards to find word forms - An example from believe*  → believe; believed; believes
+3. Wildcards to find word forms - An example from believe*  → believe; believed; believes
 
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_wildcard_search_screenshot.png)
 
 
-D.  n-grams or word groups/clusters 
+4.  n-grams or word groups/clusters 
 
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_ngram_search_screenshot.png)
 
