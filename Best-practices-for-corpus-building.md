@@ -54,6 +54,9 @@ First, we’ll look at three different types of frequency searches using the fre
 
 ![](https://github.com/writecrow/ciabatta/blob/master/images/AntConc_frequency_search_screenshot.png)
 
+<kbd><img src="https://github.com/writecrow/ciabatta/blob/master/images/AntConc_frequency_search_screenshot.png" /></kbd>
+
+
 
 **Alphabetical order**
 
