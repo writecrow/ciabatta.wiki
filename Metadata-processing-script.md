@@ -18,7 +18,7 @@ Before you try to run this script, make sure you have the following installed:
 | `conda install xlrd`                 |   `pip install xlrd`                             |
 | `conda install pyyaml`               |   `pip install pyyaml`                           |
 
-Note: If these commands do not work, you might have to install [Anaconda](https://docs.anaconda.com/anaconda/install/index.html) first.
+Note: If these commands do not work, you might need to install [Anaconda](https://docs.anaconda.com/anaconda/install/index.html) first.
 
 
 ## Downloading the script and the files
