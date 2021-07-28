@@ -6,5 +6,5 @@ This information is helpful to have on its own, as part of your dataset to keep 
 
 
 * [Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/Gathering-and-preparing-metadata)
-* [Running metadata processing script](https://github.com/writecrow/ciabatta/wiki/Metadata-processing-script)
+* [Running the metadata processing script](https://github.com/writecrow/ciabatta/wiki/Metadata-processing-script)
 
