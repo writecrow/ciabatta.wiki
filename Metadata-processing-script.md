@@ -52,7 +52,7 @@ YAML (Yet Another Markup Language or YAML Ain’t Markup Language) is often used
 
 In your terminal, navigate to where your downloaded ciabatta folder is. For example, if you unzipped the files to your Desktop, navigate to your Desktop.
 
-`cd Desktop`, then `cd ciabatta`.
+`cd Desktop`, then `cd ciabatta`
 
 Now navigate inside the metadata_prep folder inside ciabatta where the script and the folder with test files:
 
