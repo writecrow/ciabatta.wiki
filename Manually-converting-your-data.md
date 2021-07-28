@@ -5,7 +5,7 @@
   * [Open and set up converting applications/tools](#Open-and-set-up-converting-applications/tools)
   * [Add text to applications/tools](#Add-text-to-applications/tools)
   * [Annotate multimedia](#Annotate-multimedia)
-- [Next step](#Next-steps)
+- [Next steps](#Next-steps)
 - [Video demonstration](#Video-demonstration)
 
 ## Overview
