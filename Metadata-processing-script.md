@@ -29,7 +29,11 @@ There are two ways (a and b below) that you can download the script and test fil
 git clone https://github.com/writecrow/ciabatta.git
 This will download the git directory with the script and the files on your computer.
 
-Note: Your Mac might not have Git pre-installed. To get Git, copy and paste the following code in your command line (to first install Homebrew): `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. Then in your terminal type `brew install git`. To verify if the installation was successful, check your git version with `git --version`.
+Note: Your computer might not have Git pre-installed. 
+
+On a Mac: To get Git, copy and paste the following code in your command line (to first install Homebrew): `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. Then in your terminal type `brew install git`. To verify if the installation was successful, check your git version with `git --version`.
+
+On a PC: 
 
 
 ## What does the script do?
