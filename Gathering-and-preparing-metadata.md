@@ -15,7 +15,7 @@ While the spreadsheet from the Registrar’s office contains information about a
 
 <img src="https://github.com/writecrow/ciabatta/blob/master/images/metadata_spreadsheet_with_consented_students.png" width="500" height="300">
 
-
+<p>
 
 
 
