@@ -23,7 +23,7 @@ Note: If these commands do not work, you might need to install [Anaconda](https:
 
 ## Downloading the script and the files
 
-There are two ways (a and b below) you can download the script and test files.
+There are two ways (a and b below) that you can download the script and test files.
 * a) From the git website: Navigate to the ciabatta directory, then in the upper right corner click on the "Code" button and select “Download zip”. This will download the zip file on your computer. Then unzip the file (Windows users: ensure you unzip the file), and you will have the script with the folder on your computer.
 * b) From the terminal: Navigate to the ciabatta directory, then in the upper right corner click on the "Code" button and copy the link. Now navigate to your terminal on a Mac (in Windows, use Command Prompt or Powershell) and run this line:
 git clone https://github.com/writecrow/ciabatta.git
