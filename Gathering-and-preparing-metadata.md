@@ -17,5 +17,7 @@ While the spreadsheet from the Registrar’s office contains information about a
 
 
 
+
+
 Now that you have the necessary files and made necessary adjustments to the spreadsheets, you are ready to run the script. 
 
