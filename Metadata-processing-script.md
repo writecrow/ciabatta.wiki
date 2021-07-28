@@ -33,7 +33,8 @@ Note: Your computer might not have Git pre-installed.
 
 On a Mac: To get Git, copy and paste the following code in your command line (to first install Homebrew): `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. Then in your terminal type `brew install git`. To verify if the installation was successful, check your git version with `git --version`.
 
-On a PC: 
+On a PC: After you installed Anaconda, run this command:
+`conda install -c anaconda git `
 
 
 ## What does the script do?
