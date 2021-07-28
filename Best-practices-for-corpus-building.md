@@ -30,21 +30,24 @@ Note that for both of these ways of accessing corpora, or the types of corpora, 
 
 There are many ways that we can search a corpus to find answers to research questions or to develop teaching materials. Here are four common types of corpus searches: 
 
-A. Frequency with different ways to sort this types of searches – To see most frequent   
+1. Frequency with different ways to sort this types of searches – To see most frequent   
      words 
 
-B. Keyword(s) in context (KWIC) –To see the company a word/words keep
+2. Keyword(s) in context (KWIC) –To see the company a word/words keep
 
-C. Wildcard searches – To see different forms of a word
+3. Wildcard searches – To see different forms of a word
 
-D. N-grams or clusters/groups of words – To see groups of words that go together
+4. N-grams or clusters/groups of words – To see groups of words that go together
 
 
 First, we’ll look at three different types of frequency searches using the freeware tool Antconc. 
 
-A. Frequency lists - We’ll see how these can be done in three different ways 
-   a.  frequency  order - Useful to know the most frequent words.
+1. Frequency lists - We’ll see how these can be done in three different ways 
+
+   a.  frequency  order - Useful to know the most frequent words
+
    b.  alphabetical order - Useful to see related words and build vocabulary 
+
    c.  word end order – Also useful for vocabulary activities 
 
 **frequency order**
