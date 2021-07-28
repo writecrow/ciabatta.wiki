@@ -3,7 +3,7 @@
 - [What is a corpus?](#What-is-a-corpus)
 - [What kinds of corpora are there?](#What-kinds-of-corpora-are-there)
 - [What kinds of searches can you do with a corpus?](#What-kinds-of-searches-can-you-do-with-a-corpus)
-- [Do I need to build a corpus or can I use an existing corpus?](#Do-I-need-to-build-a-corpus-or-can-I-use-an-existing-corpus)
+- [Do I need to build a corpus or can I use an existing one?](#Do-I-need-to-build-a-corpus-or-can-I-use-an-existing-one)
 - [How big does my corpus need to be?](#How-big-does-my-corpus-need-to-be)
 - [If I decide to build a corpus, where do I start?](#If-I-decide-to-build-a-corpus-where-do-I-start)
 - [Additional resources](#Additional-resources)
