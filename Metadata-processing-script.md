@@ -6,6 +6,7 @@
 - [Required documents](#Required-documents)
 - [Yaml file](#Yaml-file)
 - [Running the script](#Running-the-script)
+- [Video demonstration](#Video-demonstration)
 
 
 ## Required installations
@@ -68,4 +69,8 @@ Use the following command to run the script:
 `python process_metadata_ciabatta.py --file1=test_files/consented_students.xlsx --file2=test_files/registrar_file.xlsx --yaml_file=test_files/metadata.yaml`
 
 Running the script should result in the creation of .csv file called metadata.csv.
+
+### Video demonstration
+
+A [video version of this content](https://youtu.be/P8NDOU3_COw) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
 
