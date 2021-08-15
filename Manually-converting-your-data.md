@@ -33,5 +33,7 @@ If the original files contain non-Roman characters, they will appear as (??) in 
 ## Next steps
 After manually converting your texts, you should save it with a filename using the filenaming convention that you have established for your corpus. For more information on creating filenames, please see [adding headers and changing file names wiki](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames).
 
+### Video demonstration
 
+[![click for video](https://img.youtube.com/vi/bVicRUyAy-s/mqdefault.jpg)](https://youtu.be/mwxMDyTQDlE)
 
