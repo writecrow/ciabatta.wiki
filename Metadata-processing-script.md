@@ -70,7 +70,7 @@ Use the following command to run the script:
 
 Running the script should result in the creation of .csv file called metadata.csv.
 
-### Video demonstration
+## Video demonstration
 
 A [video version of this content](https://youtu.be/P8NDOU3_COw) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
 
