@@ -35,5 +35,5 @@ After manually converting your texts, you should save it with a filename using t
 
 ### Video demonstration
 
-[![click for video](https://github.com/writecrow/ciabatta/blob/ceb87ff298dfe43e59e5a2812814607e95de900d/images/Manually%20converting%20your%20data.png)](https://youtu.be/mwxMDyTQDlE)
+[![click for video](https://github.com/writecrow/ciabatta/blob/master/images/Manually%20converting%20your%20data.png)](https://youtu.be/mwxMDyTQDlE)
 
