@@ -129,7 +129,7 @@ Egbert, J., Larsson, T., & Biber, D. (2020). Doing linguistics with a corpus: Me
 * [WordSmith](https://lexically.net/wordsmith/)
 
 ## Video
-[![click for video](https://github.com/writecrow/ciabatta/blob/master/images/Why%20build%20a%20corpus_%20%20%20.jpg)](https://youtu.be/mwxMDyTQDlE)
+[![click for video](https://github.com/writecrow/ciabatta/blob/master/images/Why%20build%20a%20corpus_%20%20%20.jpg)](https://youtu.be/-x9bzg9m2OQ)
 
 
 
