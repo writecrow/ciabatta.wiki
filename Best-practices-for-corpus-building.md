@@ -9,7 +9,7 @@
 - [Additional resources](#Additional-resources)
   * [Readings](#Readings)
   * [Tools](#Tools)
-- [Video](#If-I-decide-to-build-a-corpus-where-do-I-start)
+- [Video](#Video)
 ## What is a corpus? 
 A corpus is a principled/purposeful collection of texts (e.g., news language, academic research articles, conversations) that are stored electronically.  But this isn’t just a random collection, it’s shaped to represent the type of language you want to explore. That way a corpus can be used to answer questions about language. To put it very simply, a corpus is a collection of language that is used to describe some aspect of language use or to answer a question about language use. For example, we can find out which verbs and tenses are most common when presenting an argument vs. telling a story, or whether the use of adjectives varies across genders, or which transition words are most common in different genres. 
 
