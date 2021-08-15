@@ -9,7 +9,7 @@
 - [Additional resources](#Additional-resources)
   * [Readings](#Readings)
   * [Tools](#Tools)
-- [Video](#Video)
+- [Video presentation](#Video presentation)
 ## What is a corpus? 
 A corpus is a principled/purposeful collection of texts (e.g., news language, academic research articles, conversations) that are stored electronically.  But this isn’t just a random collection, it’s shaped to represent the type of language you want to explore. That way a corpus can be used to answer questions about language. To put it very simply, a corpus is a collection of language that is used to describe some aspect of language use or to answer a question about language use. For example, we can find out which verbs and tenses are most common when presenting an argument vs. telling a story, or whether the use of adjectives varies across genders, or which transition words are most common in different genres. 
 
@@ -128,8 +128,8 @@ Egbert, J., Larsson, T., & Biber, D. (2020). Doing linguistics with a corpus: Me
 * [How to use AntConc playlist](https://youtube.com/playlist?list=PLiRIDpYmiC0Ta0-Hdvc1D7hG6dmiS_TZj)
 * [WordSmith](https://lexically.net/wordsmith/)
 
-## Video
-[![click for video](https://github.com/writecrow/ciabatta/blob/master/images/Why%20build%20a%20corpus_%20%20%20.jpg)](https://youtu.be/-x9bzg9m2OQ)
+## Video presentation
+A [video version of this content](https://youtu.be/-x9bzg9m2OQ) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
 
 
 
