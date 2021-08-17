@@ -21,9 +21,7 @@ Corpus Text Processor (**to [download here](#installation)** for [**Windows**](h
 After running operations on a set of files, Corpus Text Processor provides debugging output that indicates how many files were processed and which files, if any, had issues.
 
 ## Installation
-- [Windows](https://github.com/writecrow/corpus_text_processor/releases/download/1.0.1/CorpusTextProcessor.exe) (1.0.1; released April 21, 2020)
-
-- [Mac](https://github.com/writecrow/corpus_text_processor/releases/download/1.0.1/MAC_CorpusTextProcessor.pkg) (1.0.1; released April 21, 2020)
+Download the latest version of the Corpus Text Processor for Windows or MacOS at https://github.com/writecrow/corpus_text_processor/releases
 
 ### Trouble installing?
 - See [Windows Installation](https://github.com/writecrow/corpus_text_processor/wiki/Windows-Installation)
