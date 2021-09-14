@@ -102,7 +102,7 @@ The relationships Crow has cultivated with our participants and other stakeholde
 
 ## Video presentation
 
-A [video version of this content](https://www.youtube.com/watch?v=liPY9gn1Pio&list=PLLPOSU8uTvlvIq2w8JOoSL1VD71OEIuJk) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
+[![click for video](https://github.com/writecrow/ciabatta/blob/79379c62d168abe85b777975b60fbab82cf49ebe/images/3.jpg)](https://www.youtube.com/watch?v=liPY9gn1Pio) 
 
 ## Next steps
 
