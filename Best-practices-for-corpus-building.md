@@ -128,8 +128,8 @@ Egbert, J., Larsson, T., & Biber, D. (2020). Doing linguistics with a corpus: Me
 * [How to use AntConc playlist](https://youtube.com/playlist?list=PLiRIDpYmiC0Ta0-Hdvc1D7hG6dmiS_TZj)
 * [WordSmith](https://lexically.net/wordsmith/)
 
-## Video presentation
-A [video version of this content](https://youtu.be/-x9bzg9m2OQ) is available [on our YouTube channel](https://www.youtube.com/channel/UCVcF4DkKDDT22AN65BJj3ng).
+### Video demonstration
 
+[![click for video](https://img.youtube.com/vi/bVicRUyAy-s/mqdefault.jpg)](https://youtu.be/-x9bzg9m2OQ) 
 
 
