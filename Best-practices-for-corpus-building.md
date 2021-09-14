@@ -130,6 +130,6 @@ Egbert, J., Larsson, T., & Biber, D. (2020). Doing linguistics with a corpus: Me
 
 ### Video demonstration
 
-[![click for video](https://img.youtube.com/vi/bVicRUyAy-s/mqdefault.jpg)](https://youtu.be/-x9bzg9m2OQ) 
+[![click for video](https://github.com/writecrow/ciabatta/blob/79379c62d168abe85b777975b60fbab82cf49ebe/images/1.jpg)](https://youtu.be/-x9bzg9m2OQ) 
 
 
