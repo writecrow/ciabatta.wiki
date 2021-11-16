@@ -24,7 +24,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [6. Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/6.-Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
     
-[6a. Automatic processing with our Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
+[6a. Automatic processing with our Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/6a.-Corpus-Text-Processor)
 
 [6b. Manually converting your data](https://github.com/writecrow/ciabatta/wiki/Manually-converting-your-data)
 
