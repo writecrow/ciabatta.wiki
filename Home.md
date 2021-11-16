@@ -12,20 +12,20 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 **Contents**
 
-- [Why build a corpus? Key considerations before you start](https://github.com/writecrow/ciabatta/wiki/Best-practices-for-corpus-building)
-- CIABATTA overview
-- [Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/Ethical-issues-in-corpus-building)
-- [Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/Checking-consents-and-collecting-data)
-- [Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
-- [Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
+1. [Why build a corpus? Key considerations before you start](https://github.com/writecrow/ciabatta/wiki/Best-practices-for-corpus-building)
+2. CIABATTA overview
+3. [Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/Ethical-issues-in-corpus-building)
+4. [Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/Checking-consents-and-collecting-data)
+5. [Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
+6. [Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
   * Automatic processing with our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
   * [Manually converting your data](https://github.com/writecrow/ciabatta/wiki/Manually-converting-your-data)
-- [Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/Organizing,-preparing-and-processing-metadata)
+7. [Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/Organizing,-preparing-and-processing-metadata)
   * [Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/Gathering-and-preparing-metadata)
   * [Metadata processing script](https://github.com/writecrow/ciabatta/wiki/Metadata-processing-script)
-- [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
-- [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
-- [How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
+8. [Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/Adding-headers-and-changing-filenames)
+9. [Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
+10. [How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
  
 
 
