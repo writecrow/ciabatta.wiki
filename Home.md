@@ -40,7 +40,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [8b. Adding headers and changing filenames script](https://github.com/writecrow/ciabatta/wiki/8b.-Adding-headers-and-changing-filenames-script)
 
-[9. Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
+[9. Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/9.-Deidentifying-Your-Data)
 
 [10. How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
  
