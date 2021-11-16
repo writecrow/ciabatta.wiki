@@ -18,7 +18,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [3. Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/3.-Ethical-issues-in-corpus-building)
 
-[4. Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/Checking-consents-and-collecting-data)
+[4. Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/4.-Checking-consents-and-collecting-data)
 
 [5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
 
