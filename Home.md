@@ -28,7 +28,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [6b. Manually converting your data](https://github.com/writecrow/ciabatta/wiki/6b.-Manually-converting-your-data)
 
-[7. Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/Organizing,-preparing-and-processing-metadata)
+[7. Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/7.-Organizing,-preparing-and-processing-metadata)
 
 [7a. Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/Gathering-and-preparing-metadata)
 
