@@ -44,6 +44,8 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [9a. Automatic deidentification](https://github.com/writecrow/ciabatta/wiki/9a.-Automatic-deidentification)
 
+[9b. Manual deidentification](https://github.com/writecrow/ciabatta/wiki/9b.-Manual-deidentification)
+
 [10. How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
  
 
