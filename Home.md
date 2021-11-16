@@ -20,7 +20,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [4. Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/4.-Checking-consents-and-collecting-data)
 
-[5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
+[5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/5.-Organizing-your-Data)
 
 [6. Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
     
