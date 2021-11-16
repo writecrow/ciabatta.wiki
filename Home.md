@@ -14,7 +14,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [1. Why build a corpus? Key considerations before you start](https://github.com/writecrow/ciabatta/wiki/1.-Why-build-a-corpus%3F-Key-considerations-before-you-start)
 
-2. CIABATTA overview
+[2. CIABATTA overview](2.-CIABATTA-overview)
 
 [3. Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/Ethical-issues-in-corpus-building)
 
