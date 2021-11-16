@@ -30,7 +30,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [7. Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/7.-Organizing,-preparing-and-processing-metadata)
 
-[7a. Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/Gathering-and-preparing-metadata)
+[7a. Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/7a.-Gathering-and-preparing-metadata)
 
 [7b. Metadata processing script](https://github.com/writecrow/ciabatta/wiki/Metadata-processing-script)
 
