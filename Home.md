@@ -26,7 +26,7 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
     
 [6a. Automatic processing with our Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/6a.-Corpus-Text-Processor)
 
-[6b. Manually converting your data](https://github.com/writecrow/ciabatta/wiki/Manually-converting-your-data)
+[6b. Manually converting your data](https://github.com/writecrow/ciabatta/wiki/6b.-Manually-converting-your-data)
 
 [7. Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/Organizing,-preparing-and-processing-metadata)
 
