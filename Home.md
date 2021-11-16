@@ -17,11 +17,14 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 2. CIABATTA overview
 
 [3. Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/Ethical-issues-in-corpus-building)
-4. [Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/Checking-consents-and-collecting-data)
-5. [Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
-6. [Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
+
+[4. Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/Checking-consents-and-collecting-data)
+
+[5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/Organizing-your-Data)
+
+[6. Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
     
-6a. Automatic processing with our [Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
+[6a. Automatic processing with our Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/Corpus-Text-Processor)
 
 6b. [Manually converting your data](https://github.com/writecrow/ciabatta/wiki/Manually-converting-your-data)
 
