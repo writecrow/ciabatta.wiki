@@ -36,7 +36,9 @@ We recommend NOT using Safari or Chrome with the Wiki, tools, or github more gen
 
 [8. Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/8.-Adding-headers-and-changing-filenames)
 
-[8a. Why add headers and filenames?](https://github.com/writecrow/ciabatta/wiki/Why-add-headers-and-changing-filenames)
+[8a. Why add headers and filenames?](https://github.com/writecrow/ciabatta/wiki/8a.-Why-add-headers-and-changing-filenames)
+
+[8b. Adding headers and changing filenames script](https://github.com/writecrow/ciabatta/wiki/8b.-Adding-headers-and-changing-filenames-script)
 
 [9. Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/Deidentifying-Your-Data)
 
