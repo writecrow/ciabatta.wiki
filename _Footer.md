@@ -1,1 +1,3 @@
-See a problem in this wiki? [Report an issue](https://github.com/writecrow/ciabatta/issues). Don't know how? [Get help reporting](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue).
+**CIABATTA: Corpus in a Box: Automated Tools, Tutorials, & Advising** 
+
+See a problem in this wiki? [Report an issue](https://github.com/writecrow/ciabatta/issues). Unsure how to report using GitHub? [Get help reporting](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue).
