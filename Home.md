@@ -10,13 +10,13 @@ We recommend **not** using Safari or Chrome with the Wiki, tools, or GitHub more
 
 **Contents**
 
-[1. Why build a corpus? Key considerations before you start](https://github.com/writecrow/ciabatta/wiki/1.-Why-build-a-corpus%3F-Key-considerations-before-you-start)
+[1. Why build a corpus? Key considerations before you start](1.-Why-build-a-corpus%3F-Key-considerations-before-you-start)
 
 [2. CIABATTA overview](2.-CIABATTA-overview)
 
-[3. Ethical issues in corpus building](https://github.com/writecrow/ciabatta/wiki/3.-Ethical-issues-in-corpus-building)
+[3. Ethical issues in corpus building](3.-Ethical-issues-in-corpus-building)
 
-[4. Checking consents and collecting data](https://github.com/writecrow/ciabatta/wiki/4.-Checking-consents-and-collecting-data)
+[4. Checking consents and collecting data](4.-Checking-consents-and-collecting-data)
 
 [5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/5.-Organizing-your-Data)
 
