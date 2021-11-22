@@ -3,7 +3,7 @@ CIABATTA stands for "Corpus In A Box: Automated Tools, Tutorials, & Advising." I
 
 CIABATTA provides templates for corpus building -- examples, design patterns, best practices, and step-by-step processes -- that provide a starting point for developing new corpora. The guides and guidelines included here can be used as-is, or can be extended to fit the particular needs of a given corpus.
 
-We recommend NOT using Safari or Chrome with the Wiki, tools, or github more generally.
+We recommend **not** using Safari or Chrome with the Wiki, tools, or GitHub more generally.
 
 
 ***
