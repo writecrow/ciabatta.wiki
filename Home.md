@@ -18,32 +18,32 @@ We recommend **not** using Safari or Chrome with the Wiki, tools, or GitHub more
 
 [4. Checking consents and collecting data](4.-Checking-consents-and-collecting-data)
 
-[5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/5.-Organizing-your-Data)
+[5. Organizing your data](5.-Organizing-your-Data)
 
-[6. Converting, encoding, and standardizing your data](https://github.com/writecrow/ciabatta/wiki/6.-Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
+[6. Converting, encoding, and standardizing your data](6.-Converting,-encoding,-and-standardizing-your-data)
     
-[6a. Automatic processing with our Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/6a.-Corpus-Text-Processor)
+[6a. Automatic processing with our Corpus Text Processor](6a.-Automatic-processing-with-our-Corpus-Text-Processor)
 
-[6b. Manually converting your data](https://github.com/writecrow/ciabatta/wiki/6b.-Manually-converting-your-data)
+[6b. Manually converting your data](6b.-Manually-converting-your-data)
 
-[7. Organizing, preparing and processing metadata](https://github.com/writecrow/ciabatta/wiki/7.-Organizing,-preparing-and-processing-metadata)
+[7. Organizing, preparing and processing metadata](7.-Organizing,-preparing-and-processing-metadata)
 
-[7a. Gathering and preparing metadata](https://github.com/writecrow/ciabatta/wiki/7a.-Gathering-and-preparing-metadata)
+[7a. Gathering and preparing metadata](7a.-Gathering-and-preparing-metadata)
 
-[7b. Metadata processing script](https://github.com/writecrow/ciabatta/wiki/7b.-Metadata-processing-script)
+[7b. Metadata processing script](7b.-Metadata-processing-script)
 
-[8. Adding headers and changing filenames](https://github.com/writecrow/ciabatta/wiki/8.-Adding-headers-and-changing-filenames)
+[8. Adding headers and changing filenames](8.-Adding-headers-and-changing-filenames)
 
-[8a. Why add headers and filenames?](https://github.com/writecrow/ciabatta/wiki/8a.-Why-add-headers-and-changing-filenames)
+[8a. Why add headers and filenames?](8a.-Why-add-headers-and-filenames)
 
-[8b. Adding headers and changing filenames script](https://github.com/writecrow/ciabatta/wiki/8b.-Adding-headers-and-changing-filenames-script)
+[8b. Adding headers and changing filenames script](8b.-Adding-headers-and-changing-filenames-script)
 
-[9. Deidentifying your data](https://github.com/writecrow/ciabatta/wiki/9.-Deidentifying-Your-Data)
+[9. Deidentifying your data](9.-Deidentifying-Your-Data)
 
-[9a. Automatic deidentification](https://github.com/writecrow/ciabatta/wiki/9a.-Automatic-deidentification)
+[9a. Automatic deidentification](9a.-Automatic-deidentification)
 
-[9b. Manual deidentification](https://github.com/writecrow/ciabatta/wiki/9b.-Manual-deidentification)
+[9b. Manual deidentification](9b.-Manual-deidentification)
 
-[How to report an issue](https://github.com/writecrow/ciabatta/wiki/How-to-report-an-issue)
+[How to report an issue](How-to-report-an-issue)
  
 ***
