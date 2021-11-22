@@ -20,7 +20,7 @@ We recommend **not** using Safari or Chrome with the Wiki, tools, or GitHub more
 
 [5. Organizing your data](https://github.com/writecrow/ciabatta/wiki/5.-Organizing-your-Data)
 
-[6. Converting your data to .txt, encoding to utf-8, and standardizing characters](https://github.com/writecrow/ciabatta/wiki/6.-Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
+[6. Converting, encoding, and standardizing your data](https://github.com/writecrow/ciabatta/wiki/6.-Converting-your-data-to-.txt,-encoding-to-utf-8,-and-standardizing-characters)
     
 [6a. Automatic processing with our Corpus Text Processor](https://github.com/writecrow/ciabatta/wiki/6a.-Corpus-Text-Processor)
 
