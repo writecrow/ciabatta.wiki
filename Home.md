@@ -10,7 +10,7 @@ We recommend **not** using Safari or Chrome with the Wiki, tools, or GitHub more
 
 # Contents 
 
-[1. Why build a corpus? Key considerations before you start](1.-Why-build-a-corpus%3F-Key-considerations-before-you-start)
+[1. Best practices for corpus building](1.-Best-practices-for-corpus-building)
 
 [2. CIABATTA overview](2.-CIABATTA-overview)
 
