@@ -30,7 +30,7 @@ We recommend **not** using Safari or Chrome with the Wiki, tools, or GitHub more
 
 [7a. Gathering and preparing metadata](7a.-Gathering-and-preparing-metadata)
 
-[7b. Metadata processing script](7b.-Metadata-processing-script)
+[7b. Running the metadata processing script](7b.-Running-the-metadata-processing-script)
 
 [8. Adding headers and changing filenames](8.-Adding-headers-and-changing-filenames)
 
