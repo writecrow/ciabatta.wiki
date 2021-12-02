@@ -3,8 +3,6 @@
 - [Create a GitHub account if needed](#create-a-github-account-if-needed)
 - [Look for similar issues already reported](#look-for-similar-issues-already-reported)
 - [Report your issue](#report-your-issue)
-  * [Add to an existing issue](#add-to-an-existing-issue)
-  * [Submit a new issue](#submit-a-new-issue)
 - [After you submit your issue](#after-you-submit-your-issue)
 
 Thank you for using CIABATTA. If you have any problems with the software that we’ve created or the scripts that we’ve written, we ask that you share that information with us using GitHub. That is the best way for us to work with our developers to solve the problem.
