@@ -38,6 +38,8 @@ This should open an editor window, as in the screenshot below, where you can sum
 
 <img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="715" height="360" alt="Screenshot: Adding a new issue" />
 
+To add a screenshot or attachment, simply drag it into the editing window. 
+
 # After you submit your issue
 
 Crow developers will review the issue you raise and will contact you via GitHub when it is resolved, or if more information will be helpful.
@@ -46,6 +48,7 @@ Again, because we are providing CIABATTA as a free resource, this may take some 
 
 ***
 
+***
 
 ***
 
