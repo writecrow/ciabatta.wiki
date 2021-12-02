@@ -8,11 +8,15 @@ To report an issue, you need a Github account. If you don’t already have one, 
 
 After you are signed in your GitHub account, select the [**Issues** tab](https://github.com/writecrow/ciabatta/issues).
 
-![](https://github.com/writecrow/ciabatta/blob/master/images/issues-highlight.png)
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/issues-highlight.png" width="380" height="126" alt="Issues tab" /> 
 
 # Look for similar issues already reported
 
-After opening the Issues tab, you will see a list of previously reported issues. Please review this list and see if any of the issues are similar to the one you are experiencing. If so, you will add to that existing issue.
+After opening the Issues tab, you will see a list of previously reported issues. 
+
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="715" height="360" alt="Screenshot: List of existing issues" />
+
+Please review this list and see if any of the issues are similar to the one you are experiencing. If so, you will add to that existing issue.
 
 If none of the issues look like yours, you will submit a new issue.
 
@@ -25,8 +29,6 @@ If you can share a screenshot, that is often very helpful, too.
 ## Add to an existing issue
 
 If you found a previous issue, select the issue which is like yours on the **Issues** tab. 
-
-
 
 You’ll see previous comments by other CIABATTA users. Please take a moment to review those comments, then add a comment of your own that shares your experience and builds on what the previous CIABATTA users said. 
 
