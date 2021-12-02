@@ -6,7 +6,9 @@ If you have a question about using CIABATTA, a suggestion for us, or other thing
 
 To report an issue, you need a Github account. If you don’t already have one, create one here: https://github.com/signup 
 
-After you are signed in your GitHub account, select the Issues tab. https://github.com/writecrow/ciabatta/issues 
+After you are signed in your GitHub account, select the [**Issues** tab](https://github.com/writecrow/ciabatta/issues).
+
+![](images/issues-highlight.png)
 
 # Look for similar issues already reported
 
@@ -22,7 +24,11 @@ If you can share a screenshot, that is often very helpful, too.
 
 ## Add to an existing issue
 
-If you found a previous issue, select the issue which is like yours on the “Issues” tab. You’ll see previous comments by other CIABATTA users. Please take a moment to review those comments, then add a comment of your own that shares your experience and builds on what the previous CIABATTA users said. 
+If you found a previous issue, select the issue which is like yours on the **Issues** tab. 
+
+
+
+You’ll see previous comments by other CIABATTA users. Please take a moment to review those comments, then add a comment of your own that shares your experience and builds on what the previous CIABATTA users said. 
 
 ## Submit a new issue
 
