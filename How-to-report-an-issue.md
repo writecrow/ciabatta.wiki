@@ -8,7 +8,7 @@ To report an issue, you need a Github account. If you don’t already have one, 
 
 After you are signed in your GitHub account, select the [**Issues** tab](https://github.com/writecrow/ciabatta/issues).
 
-![](issues-highlight.png)
+![](https://github.com/writecrow/ciabatta/blob/master/images/issues-highlight.png)
 
 # Look for similar issues already reported
 
