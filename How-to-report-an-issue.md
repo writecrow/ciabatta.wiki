@@ -14,8 +14,6 @@ After you are signed in your GitHub account, select the [**Issues** tab](https:/
 
 After opening the Issues tab, you will see a list of previously reported issues. 
 
-<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="715" height="360" alt="Screenshot: List of existing issues" />
-
 Please review this list and see if any of the issues are similar to the one you are experiencing. If so, you will add to that existing issue.
 
 If none of the issues look like yours, you will submit a new issue.
@@ -34,19 +32,17 @@ You’ll see previous comments by other CIABATTA users. Please take a moment to 
 
 ## Submit a new issue
 
-If you found a new issue, please select the “New issue” button.
+If you found a new issue, please select the [“New issue” button](https://github.com/writecrow/ciabatta/issues/new).
 
 This should open an editor window, as in the screenshot below, where you can summarize your issue.
 
-https://github.com/writecrow/ciabatta/issues/new
+<img src="https://github.com/writecrow/ciabatta/blob/master/images/Screen%20Shot%20Report%20New%20Issue.png" width="715" height="360" alt="Screenshot: Adding a new issue" />
 
 # After you submit your issue
 
-Crow developers will review the issue you raise. 
+Crow developers will review the issue you raise and will contact you via GitHub when it is resolved, or if more information will be helpful.
 
 Again, because we are providing CIABATTA as a free resource, this may take some time. 
-
-
 
 ***
 
