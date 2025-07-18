@@ -4,6 +4,10 @@ CIABATTA stands for "Corpus In A Box: Automated Tools, Tutorials, & Advising." I
 
 CIABATTA provides templates and [code](https://github.com/writecrow/ciabatta) for corpus building -- examples, design patterns, best practices, and step-by-step processes -- that provide a starting point for developing new corpora. The guides and guidelines included here can be used as-is, or can be extended to fit the particular needs of a given corpus.
 
+You can also read about CIABATTA in our article for _Research Methods in Applied Linguistics_:
+
+Goulart, L., Staples, S., Novikov, A., Picoral, A., & Reppen, R. (2024). An introduction to CIABATTA: Increasing accessibility to corpus creation for non-experts. _Research Methods in Applied Linguistics, 3_(3). [https://doi.org/10.1016/j.rmal.2024.100146](https://doi.org/10.1016/j.rmal.2024.100146)
+
 We recommend **not** using Safari with the Wiki, tools, or GitHub more generally.
 
 ***
